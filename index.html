@@ -8609,9 +8609,23 @@ class HeartQuestMultiplayer {
         this.showInviteBanner('travel', msg.from, msg.dest.region || `Stage ${msg.dest.stage}`, msg.dest);
         break;
       case 'travel_execute':
-        if (msg.inHome) this.app.enterHome(msg.homeArea || 'cottage_interior', true);
-        else if (msg.region) this.app.travelToRegion(msg.region);
-        else this.app.loadStage(msg.stage || 1);
+        if (this.active) {
+          this._isApplyingRemoteTravel = true;
+          try {
+            if (msg.inHome) {
+              this.app.homeData.unlocked = true;
+              this.app.enterHome(msg.homeArea || 'cottage_exterior', false, true);
+            } else if (msg.region) {
+              this.app.travelToRegion(msg.region, true);
+            } else {
+              const targetStage = Number(msg.stage) || 1;
+              if (this.app.unlockedStage < targetStage) this.app.unlockedStage = targetStage;
+              this.app.startCampaignStage(targetStage, false, true);
+            }
+          } finally {
+            this._isApplyingRemoteTravel = false;
+          }
+        }
         break;
       case 'item_collected':
         if (this.app.collectibles) {
@@ -8625,7 +8639,12 @@ class HeartQuestMultiplayer {
         this.app.ui.refreshHUD();
         break;
       case 'quest_updated':
-        if (this.app.quests && this.app.quests.updateProgress) {
+        if (typeof msg.questId === 'string' && msg.questId.startsWith('stage_complete:')) {
+          const stNum = parseInt(msg.questId.split(':')[1], 10);
+          if (stNum >= 1 && stNum <= 5 && msg.by !== this.role) {
+            this.app.completeCurrentStage(stNum, true);
+          }
+        } else if (this.app.quests && this.app.quests.updateProgress) {
           this.app.quests.updateProgress(msg.questId, msg.progress);
         }
         break;
@@ -8683,6 +8702,50 @@ class HeartQuestMultiplayer {
         if (pEnt.animState === 'walk') pEnt.animTimer += dt;
         else pEnt.animTimer = 0;
       }
+    }
+  }
+
+  notifyTravel(dest) {
+    if (!this.active || this._isApplyingRemoteTravel) return;
+    this.send({
+      type: 'travel_propose',
+      stage: Number.isInteger(dest.stage) ? dest.stage : this.app.world.currentStage,
+      region: dest.region || null,
+      inHome: Boolean(dest.inHome),
+      homeArea: dest.homeArea || 'cottage_exterior',
+      solo: true
+    });
+  }
+
+  notifyStageComplete(stageNum) {
+    if (!this.active) return;
+    this.send({
+      type: 'quest_progress',
+      questId: `stage_complete:${stageNum}`,
+      progress: 1,
+      completed: true
+    });
+  }
+
+  snapAfterTeleport() {
+    if (!this.active) return;
+    const myEnt = this.app[this.role];
+    const partnerRole = this.getPartnerRole();
+    const pEnt = this.app[partnerRole];
+    if (pEnt) {
+      this.remoteTarget = { x: pEnt.x, y: pEnt.y, dir: pEnt.dir || 's', animState: 'idle' };
+    }
+    if (myEnt) {
+      this.lastSent = { x: myEnt.x, y: myEnt.y, dir: myEnt.dir || 's', animState: 'idle' };
+      this.send({
+        type: 'move',
+        role: this.role,
+        x: myEnt.x,
+        y: myEnt.y,
+        dir: myEnt.dir || 's',
+        animState: 'idle',
+        snap: true
+      });
     }
   }
 
@@ -21906,7 +21969,8 @@ class HeartQuestApp {
     this.ui.toast('Positions reset');
   }
 
-  travelToRegion(regionId) {
+  travelToRegion(regionId, fromNetwork = false) {
+    if (!fromNetwork && this.mp && this.mp.active) this.mp.notifyTravel({ stage: this.world.currentStage, region: regionId, inHome: false, homeArea: 'cottage_exterior' });
     this.audio.unlock();
     const rDef = getRegionDef(regionId);
     if (!this.regionFlags[regionId]) this.regionFlags[regionId] = {};
@@ -21929,7 +21993,9 @@ class HeartQuestApp {
       this.pet.x = this.soufiane.x - 16;
       this.pet.y = this.soufiane.y + 6;
       this.particles.initAmbient(this.world.widthPx, this.world.heightPx, this.settings.animQuality);
-      this.camera.snapTo(this.soufiane.x, this.soufiane.y, this.world.widthPx, this.world.heightPx);
+      const _tc = (this.mp && this.mp.active) ? this.getActiveChar() : this.soufiane;
+      this.camera.snapTo(_tc.x, _tc.y, this.world.widthPx, this.world.heightPx);
+      if (this.mp && this.mp.active) this.mp.snapAfterTeleport();
       this.ui.closeAllModals();
       this.ui.showScreen('game');
       this.engine.resize();
@@ -22002,11 +22068,12 @@ class HeartQuestApp {
     this.saveCurrentGame();
   }
 
-  enterHome(area = 'cottage_exterior', fromDoor = false) {
+  enterHome(area = 'cottage_exterior', fromDoor = false, fromNetwork = false) {
     if (!this.homeData.unlocked && !this.chapter1Completed && !this.completedStages.has(5) && !this.settings.devMode) {
       this.ui.toast('Complete Chapter 1 (all 5 stages) to unlock Our Little Cottage! 🏡');
       return;
     }
+    if (!fromNetwork && this.mp && this.mp.active) this.mp.notifyTravel({ stage: this.world.currentStage, region: null, inHome: true, homeArea: area });
     this.audio.unlock();
     this.ui.fadeTransition(() => {
       this.inGame = true;
@@ -22023,7 +22090,9 @@ class HeartQuestApp {
       this.soufiane.x = sx; this.soufiane.y = sy;
       this.marwa.x = sx + 14; this.marwa.y = sy;
       this.pet.x = sx - 14; this.pet.y = sy;
-      this.camera.snapTo(this.soufiane.x, this.soufiane.y, this.world.widthPx, this.world.heightPx);
+      const _hc = (this.mp && this.mp.active) ? this.getActiveChar() : this.soufiane;
+      this.camera.snapTo(_hc.x, _hc.y, this.world.widthPx, this.world.heightPx);
+      if (this.mp && this.mp.active) this.mp.snapAfterTeleport();
       this.ui.refreshHUD();
       if (!fromDoor) {
         this.ui.showStageBanner(
@@ -22170,7 +22239,8 @@ class HeartQuestApp {
     });
   }
 
-  startCampaignStage(stageNum, isNew = false) {
+  startCampaignStage(stageNum, isNew = false, fromNetwork = false) {
+    if (!fromNetwork && this.mp && this.mp.active) this.mp.notifyTravel({ stage: stageNum, region: null, inHome: false, homeArea: 'cottage_exterior' });
     this.audio.unlock();
     const def = getStageDef(stageNum);
     if (!this.allStageFlags[stageNum]) this.allStageFlags[stageNum] = {};
@@ -22185,7 +22255,9 @@ class HeartQuestApp {
       this.marwa.x = def.spawnMarwa.x; this.marwa.y = def.spawnMarwa.y;
       this.pet.x = this.soufiane.x - 16; this.pet.y = this.soufiane.y + 6;
       this.particles.initAmbient(this.world.widthPx, this.world.heightPx, this.settings.animQuality);
-      this.camera.snapTo(this.soufiane.x, this.soufiane.y, this.world.widthPx, this.world.heightPx);
+      const _sc = (this.mp && this.mp.active) ? this.getActiveChar() : this.soufiane;
+      this.camera.snapTo(_sc.x, _sc.y, this.world.widthPx, this.world.heightPx);
+      if (this.mp && this.mp.active) this.mp.snapAfterTeleport();
       this.inGame = true;
       this.paused = false;
       this.ui.closeAllModals();
@@ -22208,7 +22280,7 @@ class HeartQuestApp {
     this.startCampaignStage(stageNum, false);
   }
 
-  completeCurrentStage(stageNum) {
+  completeCurrentStage(stageNum, fromNetwork = false) {
     this.completedStages.add(stageNum);
     if (stageNum === 1) {
       this.ui.toast('🌅 Sunset Coast unlocked!');
@@ -22242,6 +22314,7 @@ class HeartQuestApp {
       this.ui.toast(`Memory Unlocked: ${def.reward}! 📸`);
     }
     this.quests.completeStageQuest(stageNum);
+    if (!fromNetwork && this.mp && this.mp.active) this.mp.notifyStageComplete(stageNum);
     this.achievements.evaluate();
     this.ui.refreshHUD();
     this.saveCurrentGame();
