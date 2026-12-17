@@ -1,0 +1,930 @@
+{
+  "animations": [
+    {
+      "id": "animation.campfire.sequence_01",
+      "name": "Campfire Flame",
+      "sourceFile": "source/animations/sheet_06a_animations.png",
+      "frameCount": 6,
+      "expectedFrameCount": 6,
+      "frameDimensions": {
+        "width": 142,
+        "height": 150
+      },
+      "frameDurationMs": 120,
+      "loop": true,
+      "origin": {
+        "x": 71,
+        "y": 150
+      },
+      "transparent": true,
+      "consecutiveFrameDiffPct": [
+        39.45,
+        40.92,
+        39.67,
+        34.67,
+        43.21
+      ],
+      "status": "verified",
+      "frames": [
+        {
+          "frameIndex": 0,
+          "processedFile": "processed/animations/animation_campfire_sequence_01_f01.png",
+          "sourceRect": {
+            "x": 52,
+            "y": 38,
+            "width": 141,
+            "height": 150
+          },
+          "dimensions": {
+            "width": 142,
+            "height": 150
+          }
+        },
+        {
+          "frameIndex": 1,
+          "processedFile": "processed/animations/animation_campfire_sequence_01_f02.png",
+          "sourceRect": {
+            "x": 271,
+            "y": 38,
+            "width": 142,
+            "height": 150
+          },
+          "dimensions": {
+            "width": 142,
+            "height": 150
+          }
+        },
+        {
+          "frameIndex": 2,
+          "processedFile": "processed/animations/animation_campfire_sequence_01_f03.png",
+          "sourceRect": {
+            "x": 492,
+            "y": 38,
+            "width": 141,
+            "height": 150
+          },
+          "dimensions": {
+            "width": 142,
+            "height": 150
+          }
+        },
+        {
+          "frameIndex": 3,
+          "processedFile": "processed/animations/animation_campfire_sequence_01_f04.png",
+          "sourceRect": {
+            "x": 712,
+            "y": 38,
+            "width": 141,
+            "height": 150
+          },
+          "dimensions": {
+            "width": 142,
+            "height": 150
+          }
+        },
+        {
+          "frameIndex": 4,
+          "processedFile": "processed/animations/animation_campfire_sequence_01_f05.png",
+          "sourceRect": {
+            "x": 931,
+            "y": 38,
+            "width": 142,
+            "height": 150
+          },
+          "dimensions": {
+            "width": 142,
+            "height": 150
+          }
+        },
+        {
+          "frameIndex": 5,
+          "processedFile": "processed/animations/animation_campfire_sequence_01_f06.png",
+          "sourceRect": {
+            "x": 1151,
+            "y": 38,
+            "width": 141,
+            "height": 150
+          },
+          "dimensions": {
+            "width": 142,
+            "height": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "animation.water.beach_waves_01",
+      "name": "Beach Waves",
+      "sourceFile": "source/animations/sheet_06a_animations.png",
+      "frameCount": 6,
+      "expectedFrameCount": 6,
+      "frameDimensions": {
+        "width": 196,
+        "height": 196
+      },
+      "frameDurationMs": 180,
+      "loop": true,
+      "origin": {
+        "x": 98,
+        "y": 196
+      },
+      "transparent": true,
+      "consecutiveFrameDiffPct": [
+        31.6,
+        40.69,
+        44.11,
+        46.46,
+        36.55
+      ],
+      "status": "verified",
+      "frames": [
+        {
+          "frameIndex": 0,
+          "processedFile": "processed/animations/animation_water_beach_waves_01_f01.png",
+          "sourceRect": {
+            "x": 25,
+            "y": 214,
+            "width": 195,
+            "height": 196
+          },
+          "dimensions": {
+            "width": 196,
+            "height": 196
+          }
+        },
+        {
+          "frameIndex": 1,
+          "processedFile": "processed/animations/animation_water_beach_waves_01_f02.png",
+          "sourceRect": {
+            "x": 244,
+            "y": 214,
+            "width": 196,
+            "height": 196
+          },
+          "dimensions": {
+            "width": 196,
+            "height": 196
+          }
+        },
+        {
+          "frameIndex": 2,
+          "processedFile": "processed/animations/animation_water_beach_waves_01_f03.png",
+          "sourceRect": {
+            "x": 464,
+            "y": 214,
+            "width": 196,
+            "height": 196
+          },
+          "dimensions": {
+            "width": 196,
+            "height": 196
+          }
+        },
+        {
+          "frameIndex": 3,
+          "processedFile": "processed/animations/animation_water_beach_waves_01_f04.png",
+          "sourceRect": {
+            "x": 684,
+            "y": 214,
+            "width": 196,
+            "height": 196
+          },
+          "dimensions": {
+            "width": 196,
+            "height": 196
+          }
+        },
+        {
+          "frameIndex": 4,
+          "processedFile": "processed/animations/animation_water_beach_waves_01_f05.png",
+          "sourceRect": {
+            "x": 904,
+            "y": 214,
+            "width": 196,
+            "height": 196
+          },
+          "dimensions": {
+            "width": 196,
+            "height": 196
+          }
+        },
+        {
+          "frameIndex": 5,
+          "processedFile": "processed/animations/animation_water_beach_waves_01_f06.png",
+          "sourceRect": {
+            "x": 1124,
+            "y": 214,
+            "width": 195,
+            "height": 196
+          },
+          "dimensions": {
+            "width": 196,
+            "height": 196
+          }
+        }
+      ]
+    },
+    {
+      "id": "animation.water.ripple_01",
+      "name": "Water Ripple",
+      "sourceFile": "source/animations/sheet_06a_animations.png",
+      "frameCount": 6,
+      "expectedFrameCount": 6,
+      "frameDimensions": {
+        "width": 187,
+        "height": 115
+      },
+      "frameDurationMs": 140,
+      "loop": true,
+      "origin": {
+        "x": 93,
+        "y": 115
+      },
+      "transparent": true,
+      "consecutiveFrameDiffPct": [
+        22.69,
+        35.03,
+        50.06,
+        54.34,
+        33.22
+      ],
+      "status": "verified",
+      "frames": [
+        {
+          "frameIndex": 0,
+          "processedFile": "processed/animations/animation_water_ripple_01_f01.png",
+          "sourceRect": {
+            "x": 83,
+            "y": 443,
+            "width": 78,
+            "height": 115
+          },
+          "dimensions": {
+            "width": 187,
+            "height": 115
+          }
+        },
+        {
+          "frameIndex": 1,
+          "processedFile": "processed/animations/animation_water_ripple_01_f02.png",
+          "sourceRect": {
+            "x": 285,
+            "y": 443,
+            "width": 115,
+            "height": 115
+          },
+          "dimensions": {
+            "width": 187,
+            "height": 115
+          }
+        },
+        {
+          "frameIndex": 2,
+          "processedFile": "processed/animations/animation_water_ripple_01_f03.png",
+          "sourceRect": {
+            "x": 486,
+            "y": 443,
+            "width": 152,
+            "height": 115
+          },
+          "dimensions": {
+            "width": 187,
+            "height": 115
+          }
+        },
+        {
+          "frameIndex": 3,
+          "processedFile": "processed/animations/animation_water_ripple_01_f04.png",
+          "sourceRect": {
+            "x": 695,
+            "y": 443,
+            "width": 173,
+            "height": 115
+          },
+          "dimensions": {
+            "width": 187,
+            "height": 115
+          }
+        },
+        {
+          "frameIndex": 4,
+          "processedFile": "processed/animations/animation_water_ripple_01_f05.png",
+          "sourceRect": {
+            "x": 908,
+            "y": 443,
+            "width": 187,
+            "height": 115
+          },
+          "dimensions": {
+            "width": 187,
+            "height": 115
+          }
+        },
+        {
+          "frameIndex": 5,
+          "processedFile": "processed/animations/animation_water_ripple_01_f06.png",
+          "sourceRect": {
+            "x": 1134,
+            "y": 443,
+            "width": 174,
+            "height": 115
+          },
+          "dimensions": {
+            "width": 187,
+            "height": 115
+          }
+        }
+      ]
+    },
+    {
+      "id": "animation.nature.lily_pad_01",
+      "name": "Lily Pad & Lotus Bob",
+      "sourceFile": "source/animations/sheet_06a_animations.png",
+      "frameCount": 6,
+      "expectedFrameCount": 6,
+      "frameDimensions": {
+        "width": 169,
+        "height": 110
+      },
+      "frameDurationMs": 200,
+      "loop": true,
+      "origin": {
+        "x": 84,
+        "y": 110
+      },
+      "transparent": true,
+      "consecutiveFrameDiffPct": [
+        29.87,
+        37.06,
+        40.5,
+        49.43,
+        50.55
+      ],
+      "status": "verified",
+      "frames": [
+        {
+          "frameIndex": 0,
+          "processedFile": "processed/animations/animation_nature_lily_pad_01_f01.png",
+          "sourceRect": {
+            "x": 41,
+            "y": 605,
+            "width": 163,
+            "height": 110
+          },
+          "dimensions": {
+            "width": 169,
+            "height": 110
+          }
+        },
+        {
+          "frameIndex": 1,
+          "processedFile": "processed/animations/animation_nature_lily_pad_01_f02.png",
+          "sourceRect": {
+            "x": 260,
+            "y": 605,
+            "width": 164,
+            "height": 110
+          },
+          "dimensions": {
+            "width": 169,
+            "height": 110
+          }
+        },
+        {
+          "frameIndex": 2,
+          "processedFile": "processed/animations/animation_nature_lily_pad_01_f03.png",
+          "sourceRect": {
+            "x": 477,
+            "y": 605,
+            "width": 169,
+            "height": 110
+          },
+          "dimensions": {
+            "width": 169,
+            "height": 110
+          }
+        },
+        {
+          "frameIndex": 3,
+          "processedFile": "processed/animations/animation_nature_lily_pad_01_f04.png",
+          "sourceRect": {
+            "x": 701,
+            "y": 605,
+            "width": 162,
+            "height": 110
+          },
+          "dimensions": {
+            "width": 169,
+            "height": 110
+          }
+        },
+        {
+          "frameIndex": 4,
+          "processedFile": "processed/animations/animation_nature_lily_pad_01_f05.png",
+          "sourceRect": {
+            "x": 917,
+            "y": 605,
+            "width": 168,
+            "height": 110
+          },
+          "dimensions": {
+            "width": 169,
+            "height": 110
+          }
+        },
+        {
+          "frameIndex": 5,
+          "processedFile": "processed/animations/animation_nature_lily_pad_01_f06.png",
+          "sourceRect": {
+            "x": 1140,
+            "y": 605,
+            "width": 163,
+            "height": 110
+          },
+          "dimensions": {
+            "width": 169,
+            "height": 110
+          }
+        }
+      ]
+    },
+    {
+      "id": "animation.nature.cherry_petals_01",
+      "name": "Falling Cherry Blossom Petals",
+      "sourceFile": "source/animations/sheet_06b_animations.png",
+      "frameCount": 8,
+      "expectedFrameCount": 8,
+      "frameDimensions": {
+        "width": 99,
+        "height": 138
+      },
+      "frameDurationMs": 130,
+      "loop": true,
+      "origin": {
+        "x": 49,
+        "y": 138
+      },
+      "transparent": true,
+      "consecutiveFrameDiffPct": [
+        15.01,
+        21.61,
+        29.3,
+        24.09,
+        28.86,
+        25.25,
+        19.02
+      ],
+      "status": "verified",
+      "frames": [
+        {
+          "frameIndex": 0,
+          "processedFile": "processed/animations/animation_nature_cherry_petals_01_f01.png",
+          "sourceRect": {
+            "x": 52,
+            "y": 39,
+            "width": 99,
+            "height": 138
+          },
+          "dimensions": {
+            "width": 99,
+            "height": 138
+          }
+        },
+        {
+          "frameIndex": 1,
+          "processedFile": "processed/animations/animation_nature_cherry_petals_01_f02.png",
+          "sourceRect": {
+            "x": 218,
+            "y": 39,
+            "width": 85,
+            "height": 138
+          },
+          "dimensions": {
+            "width": 99,
+            "height": 138
+          }
+        },
+        {
+          "frameIndex": 2,
+          "processedFile": "processed/animations/animation_nature_cherry_petals_01_f03.png",
+          "sourceRect": {
+            "x": 382,
+            "y": 39,
+            "width": 84,
+            "height": 138
+          },
+          "dimensions": {
+            "width": 99,
+            "height": 138
+          }
+        },
+        {
+          "frameIndex": 3,
+          "processedFile": "processed/animations/animation_nature_cherry_petals_01_f04.png",
+          "sourceRect": {
+            "x": 550,
+            "y": 39,
+            "width": 88,
+            "height": 138
+          },
+          "dimensions": {
+            "width": 99,
+            "height": 138
+          }
+        },
+        {
+          "frameIndex": 4,
+          "processedFile": "processed/animations/animation_nature_cherry_petals_01_f05.png",
+          "sourceRect": {
+            "x": 707,
+            "y": 39,
+            "width": 87,
+            "height": 138
+          },
+          "dimensions": {
+            "width": 99,
+            "height": 138
+          }
+        },
+        {
+          "frameIndex": 5,
+          "processedFile": "processed/animations/animation_nature_cherry_petals_01_f06.png",
+          "sourceRect": {
+            "x": 878,
+            "y": 39,
+            "width": 84,
+            "height": 138
+          },
+          "dimensions": {
+            "width": 99,
+            "height": 138
+          }
+        },
+        {
+          "frameIndex": 6,
+          "processedFile": "processed/animations/animation_nature_cherry_petals_01_f07.png",
+          "sourceRect": {
+            "x": 1041,
+            "y": 39,
+            "width": 85,
+            "height": 138
+          },
+          "dimensions": {
+            "width": 99,
+            "height": 138
+          }
+        },
+        {
+          "frameIndex": 7,
+          "processedFile": "processed/animations/animation_nature_cherry_petals_01_f08.png",
+          "sourceRect": {
+            "x": 1194,
+            "y": 39,
+            "width": 99,
+            "height": 138
+          },
+          "dimensions": {
+            "width": 99,
+            "height": 138
+          }
+        }
+      ]
+    },
+    {
+      "id": "animation.heartlight.glow_01",
+      "name": "Heartlight Crystal Pulse",
+      "sourceFile": "source/animations/sheet_06b_animations.png",
+      "frameCount": 6,
+      "expectedFrameCount": 6,
+      "frameDimensions": {
+        "width": 106,
+        "height": 168
+      },
+      "frameDurationMs": 160,
+      "loop": true,
+      "origin": {
+        "x": 53,
+        "y": 168
+      },
+      "transparent": true,
+      "consecutiveFrameDiffPct": [
+        36.93,
+        50.97,
+        57.36,
+        59.94,
+        48.29
+      ],
+      "status": "verified",
+      "frames": [
+        {
+          "frameIndex": 0,
+          "processedFile": "processed/animations/animation_heartlight_glow_01_f01.png",
+          "sourceRect": {
+            "x": 53,
+            "y": 196,
+            "width": 89,
+            "height": 168
+          },
+          "dimensions": {
+            "width": 106,
+            "height": 168
+          }
+        },
+        {
+          "frameIndex": 1,
+          "processedFile": "processed/animations/animation_heartlight_glow_01_f02.png",
+          "sourceRect": {
+            "x": 218,
+            "y": 196,
+            "width": 88,
+            "height": 168
+          },
+          "dimensions": {
+            "width": 106,
+            "height": 168
+          }
+        },
+        {
+          "frameIndex": 2,
+          "processedFile": "processed/animations/animation_heartlight_glow_01_f03.png",
+          "sourceRect": {
+            "x": 376,
+            "y": 196,
+            "width": 100,
+            "height": 168
+          },
+          "dimensions": {
+            "width": 106,
+            "height": 168
+          }
+        },
+        {
+          "frameIndex": 3,
+          "processedFile": "processed/animations/animation_heartlight_glow_01_f04.png",
+          "sourceRect": {
+            "x": 537,
+            "y": 196,
+            "width": 106,
+            "height": 168
+          },
+          "dimensions": {
+            "width": 106,
+            "height": 168
+          }
+        },
+        {
+          "frameIndex": 4,
+          "processedFile": "processed/animations/animation_heartlight_glow_01_f05.png",
+          "sourceRect": {
+            "x": 706,
+            "y": 196,
+            "width": 95,
+            "height": 168
+          },
+          "dimensions": {
+            "width": 106,
+            "height": 168
+          }
+        },
+        {
+          "frameIndex": 5,
+          "processedFile": "processed/animations/animation_heartlight_glow_01_f06.png",
+          "sourceRect": {
+            "x": 874,
+            "y": 196,
+            "width": 88,
+            "height": 168
+          },
+          "dimensions": {
+            "width": 106,
+            "height": 168
+          }
+        }
+      ]
+    },
+    {
+      "id": "animation.lighting.lantern_01",
+      "name": "Lantern Flame Flicker",
+      "sourceFile": "source/animations/sheet_06b_animations.png",
+      "frameCount": 6,
+      "expectedFrameCount": 6,
+      "frameDimensions": {
+        "width": 92,
+        "height": 162
+      },
+      "frameDurationMs": 170,
+      "loop": true,
+      "origin": {
+        "x": 46,
+        "y": 162
+      },
+      "transparent": true,
+      "consecutiveFrameDiffPct": [
+        38.43,
+        41.08,
+        32.76,
+        53.44,
+        28.7
+      ],
+      "status": "verified",
+      "frames": [
+        {
+          "frameIndex": 0,
+          "processedFile": "processed/animations/animation_lighting_lantern_01_f01.png",
+          "sourceRect": {
+            "x": 59,
+            "y": 394,
+            "width": 91,
+            "height": 162
+          },
+          "dimensions": {
+            "width": 92,
+            "height": 162
+          }
+        },
+        {
+          "frameIndex": 1,
+          "processedFile": "processed/animations/animation_lighting_lantern_01_f02.png",
+          "sourceRect": {
+            "x": 223,
+            "y": 394,
+            "width": 90,
+            "height": 162
+          },
+          "dimensions": {
+            "width": 92,
+            "height": 162
+          }
+        },
+        {
+          "frameIndex": 2,
+          "processedFile": "processed/animations/animation_lighting_lantern_01_f03.png",
+          "sourceRect": {
+            "x": 387,
+            "y": 394,
+            "width": 91,
+            "height": 162
+          },
+          "dimensions": {
+            "width": 92,
+            "height": 162
+          }
+        },
+        {
+          "frameIndex": 3,
+          "processedFile": "processed/animations/animation_lighting_lantern_01_f04.png",
+          "sourceRect": {
+            "x": 551,
+            "y": 394,
+            "width": 92,
+            "height": 162
+          },
+          "dimensions": {
+            "width": 92,
+            "height": 162
+          }
+        },
+        {
+          "frameIndex": 4,
+          "processedFile": "processed/animations/animation_lighting_lantern_01_f05.png",
+          "sourceRect": {
+            "x": 716,
+            "y": 394,
+            "width": 88,
+            "height": 162
+          },
+          "dimensions": {
+            "width": 92,
+            "height": 162
+          }
+        },
+        {
+          "frameIndex": 5,
+          "processedFile": "processed/animations/animation_lighting_lantern_01_f06.png",
+          "sourceRect": {
+            "x": 880,
+            "y": 394,
+            "width": 88,
+            "height": 162
+          },
+          "dimensions": {
+            "width": 92,
+            "height": 162
+          }
+        }
+      ]
+    },
+    {
+      "id": "animation.nature.fireflies_01",
+      "name": "Fireflies Drift & Glow",
+      "sourceFile": "source/animations/sheet_06b_animations.png",
+      "frameCount": 6,
+      "expectedFrameCount": 6,
+      "frameDimensions": {
+        "width": 120,
+        "height": 86
+      },
+      "frameDurationMs": 150,
+      "loop": true,
+      "origin": {
+        "x": 60,
+        "y": 86
+      },
+      "transparent": true,
+      "consecutiveFrameDiffPct": [
+        38.23,
+        48.77,
+        58.5,
+        70.4,
+        41.51
+      ],
+      "status": "verified",
+      "frames": [
+        {
+          "frameIndex": 0,
+          "processedFile": "processed/animations/animation_nature_fireflies_01_f01.png",
+          "sourceRect": {
+            "x": 77,
+            "y": 611,
+            "width": 64,
+            "height": 86
+          },
+          "dimensions": {
+            "width": 120,
+            "height": 86
+          }
+        },
+        {
+          "frameIndex": 1,
+          "processedFile": "processed/animations/animation_nature_fireflies_01_f02.png",
+          "sourceRect": {
+            "x": 215,
+            "y": 611,
+            "width": 95,
+            "height": 86
+          },
+          "dimensions": {
+            "width": 120,
+            "height": 86
+          }
+        },
+        {
+          "frameIndex": 2,
+          "processedFile": "processed/animations/animation_nature_fireflies_01_f03.png",
+          "sourceRect": {
+            "x": 367,
+            "y": 611,
+            "width": 113,
+            "height": 86
+          },
+          "dimensions": {
+            "width": 120,
+            "height": 86
+          }
+        },
+        {
+          "frameIndex": 3,
+          "processedFile": "processed/animations/animation_nature_fireflies_01_f04.png",
+          "sourceRect": {
+            "x": 531,
+            "y": 611,
+            "width": 120,
+            "height": 86
+          },
+          "dimensions": {
+            "width": 120,
+            "height": 86
+          }
+        },
+        {
+          "frameIndex": 4,
+          "processedFile": "processed/animations/animation_nature_fireflies_01_f05.png",
+          "sourceRect": {
+            "x": 697,
+            "y": 611,
+            "width": 110,
+            "height": 86
+          },
+          "dimensions": {
+            "width": 120,
+            "height": 86
+          }
+        },
+        {
+          "frameIndex": 5,
+          "processedFile": "processed/animations/animation_nature_fireflies_01_f06.png",
+          "sourceRect": {
+            "x": 865,
+            "y": 611,
+            "width": 105,
+            "height": 86
+          },
+          "dimensions": {
+            "width": 120,
+            "height": 86
+          }
+        }
+      ]
+    }
+  ]
+}

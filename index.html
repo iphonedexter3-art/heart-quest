@@ -1,0 +1,1260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Heart Quest" />
+  <meta name="theme-color" content="#ff7eb3" />
+  <title>Heart Quest 5.2 — A Little World for Two</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/menu.css" />
+  <link rel="stylesheet" href="css/game.css" />
+  <link rel="stylesheet" href="css/mobile.css" />
+  <link rel="stylesheet" href="css/storybook-ui.css" />
+  <link rel="stylesheet" href="css/multiplayer.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Scene Fade Transition & Stage Banner -->
+    <div id="transition-overlay" class="transition-overlay hidden"></div>
+    <div id="loading-screen" class="loading-screen hidden" aria-live="polite">
+      <img id="loading-bg-img" class="loading-bg" src="assets/art/locations/heartlight_island.jpg" alt="" />
+      <div class="loading-card">
+        <div class="loading-kicker" id="loading-kicker">TRAVELING TO</div>
+        <h2 class="loading-title" id="loading-title">Heartlight Island</h2>
+        <p class="loading-tip" id="loading-tip">“Take your time. The world isn’t going anywhere.”</p>
+        <div class="loading-bar"><div class="loading-bar-fill"></div></div>
+      </div>
+    </div>
+    <div id="stage-banner" class="stage-banner hidden">
+      <div class="stage-banner-chap" id="stage-banner-chap">CHAPTER 1 · STAGE 1</div>
+      <h2 class="stage-banner-title" id="stage-banner-title">The Quiet Meadow</h2>
+      <p class="stage-banner-sub" id="stage-banner-sub">A peaceful beginning</p>
+    </div>
+
+    <!-- Portrait Orientation Prompt -->
+    <div id="portrait-overlay" class="overlay hidden" aria-live="polite">
+      <div class="portrait-card rpg-panel">
+        <div class="portrait-phone-icon">📱↻</div>
+        <h2>Turn your phone for the adventure! ❤️</h2>
+        <p>Heart Quest plays best in landscape mode.</p>
+        <button id="btn-portrait-dismiss" class="pixel-btn secondary" type="button">Play in Portrait Anyway</button>
+      </div>
+    </div>
+
+    <!-- Main Menu (1536x864 Exact Reference Recreation) -->
+    <section id="main-menu" class="screen active">
+      <img class="menu-art-bg" src="assets/art/backgrounds/main_menu.jpg" alt="Soufiane, Marwa, and Mochi beneath the cherry blossom tree at sunset" />
+      <canvas id="menu-bg-canvas" width="384" height="216"></canvas>
+      <div class="menu-scrim"></div>
+
+      <!-- Thin ornamental golden-brown screen frame + 4 corner flourishes -->
+      <div class="menu-frame" aria-hidden="true">
+        <span class="mf-corner mf-tl"></span>
+        <span class="mf-corner mf-tr"></span>
+        <span class="mf-corner mf-bl"></span>
+        <span class="mf-corner mf-br"></span>
+      </div>
+
+      <div class="menu-content">
+        <div class="title-badge">
+          <!-- Floating glowing pixel golden heart -->
+          <div class="title-hearts" aria-hidden="true">
+            <svg class="hq-heart-svg" viewBox="0 0 15 13" shape-rendering="crispEdges">
+              <defs>
+                <linearGradient id="hqHeartGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#fff6c7"/>
+                  <stop offset="50%" stop-color="#f7c469"/>
+                  <stop offset="100%" stop-color="#dc8b4c"/>
+                </linearGradient>
+              </defs>
+              <path d="M2,1 h3 v1 h1 v1 h1 v1 h1 v-1 h1 v-1 h1 v-1 h3 v1 h1 v1 h1 v4 h-1 v1 h-1 v1 h-1 v1 h-1 v1 h-1 v1 h-1 v1 h-1 v-1 h-1 v-1 h-1 v-1 h-1 v-1 h-1 v-1 h-1 v-1 h-1 v-4 h1 v-1 h1 z" fill="#5e2022"/>
+              <path d="M2,2 h3 v1 h1 v1 h1 v1 h1 v-1 h1 v-1 h1 v-1 h3 v1 h1 v3 h-1 v1 h-1 v1 h-1 v1 h-1 v1 h-1 v1 h-1 v-1 h-1 v-1 h-1 v-1 h-1 v-1 h-1 v-1 h-1 v-3 h1 z" fill="url(#hqHeartGrad)"/>
+              <rect x="3" y="3" width="2" height="1" fill="#fffce0"/>
+              <rect x="3" y="4" width="1" height="1" fill="#fffce0"/>
+            </svg>
+          </div>
+          <!-- Fantasy Serif HEART QUEST Logo SVG -->
+          <h1 class="game-title" aria-label="HEART QUEST">
+            <svg class="hq-logo-svg" viewBox="0 0 760 128" role="img" aria-label="HEART QUEST">
+              <defs>
+                <linearGradient id="hqGoldGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#fff6cd"/>
+                  <stop offset="48%" stop-color="#f8d289"/>
+                  <stop offset="78%" stop-color="#eba968"/>
+                  <stop offset="100%" stop-color="#dc8a58"/>
+                </linearGradient>
+                <filter id="hqLogoShadow" x="-10%" y="-10%" width="120%" height="130%">
+                  <feDropShadow dx="0" dy="4" stdDeviation="0" flood-color="#4e191a" flood-opacity="0.88"/>
+                  <feDropShadow dx="0" dy="7" stdDeviation="3" flood-color="#4e191a" flood-opacity="0.32"/>
+                </filter>
+              </defs>
+              <g filter="url(#hqLogoShadow)" font-family="'Cinzel Decorative', 'Cinzel', 'Palatino Linotype', 'Book Antiqua', Georgia, serif" font-weight="700" text-anchor="middle">
+                <text x="380" y="96" fill="#5b1e21" stroke="#5b1e21" stroke-width="14" stroke-linejoin="round" letter-spacing="4">
+                  <tspan font-size="108">H</tspan><tspan font-size="88">EART </tspan><tspan font-size="106">Q</tspan><tspan font-size="88">UEST</tspan>
+                </text>
+                <text x="380" y="96" fill="url(#hqGoldGrad)" stroke="#7c2f2d" stroke-width="1.5" stroke-linejoin="round" letter-spacing="4">
+                  <tspan font-size="108">H</tspan><tspan font-size="88">EART </tspan><tspan font-size="106">Q</tspan><tspan font-size="88">UEST</tspan>
+                </text>
+              </g>
+            </svg>
+          </h1>
+          <p class="game-subtitle">THE WORLD BEYOND · A LITTLE WORLD FOR TWO</p>
+        </div>
+
+        <!-- Hidden legacy status pill so existing JS refs never fail -->
+        <div id="menu-profile-pill" class="menu-profile-pill" style="display:none">
+          <div class="menu-profile-left">
+            <img class="menu-pet-dot" src="assets/art/portraits/mochi.jpg" alt="Mochi" />
+            <span id="menu-save-status">Chapter 1 · Ready to Explore</span>
+          </div>
+          <span id="menu-hearts-badge">♥ 0</span>
+        </div>
+
+        <!-- Central Wooden Parchment Menu Panel -->
+        <div class="menu-scroll-card">
+          <div class="menu-scroll-header" aria-hidden="true">
+            <span class="ms-corner ms-tl"></span>
+            <span class="ms-corner ms-tr"></span>
+            <span class="ms-vine ms-vine-l"></span>
+            <span class="ms-heart">♥</span>
+            <span class="ms-vine ms-vine-r"></span>
+          </div>
+          <nav class="menu-buttons" aria-label="Main Menu">
+            <button id="btn-continue" class="pixel-btn primary active-item" type="button">CONTINUE ADVENTURE</button>
+            <button id="btn-play" class="pixel-btn" type="button">NEW GAME</button>
+            <button id="btn-play-together" class="pixel-btn" type="button">PLAY TOGETHER</button>
+            <button id="btn-chapters" class="pixel-btn" type="button">CHAPTERS</button>
+            <button id="btn-menu-worldmap" class="pixel-btn" type="button">WORLD MAP</button>
+            <button id="btn-menu-memories" class="pixel-btn" type="button">MEMORIES</button>
+            <button id="btn-menu-custom" class="pixel-btn" type="button">CUSTOMIZE</button>
+            <button id="btn-settings" class="pixel-btn" type="button">SETTINGS</button>
+            <!-- Legacy secondary buttons kept hidden in DOM so existing main.js listeners bind safely -->
+            <button id="btn-menu-home" type="button" style="display:none" aria-hidden="true">Our Home</button>
+            <button id="btn-dev-mode" type="button" style="display:none" aria-hidden="true">Dev Mode</button>
+            <button id="btn-credits" type="button" style="display:none" aria-hidden="true">Credits</button>
+          </nav>
+          <span class="ms-corner ms-bl" aria-hidden="true"></span>
+          <span class="ms-corner ms-br" aria-hidden="true"></span>
+        </div>
+      </div>
+
+      <div class="menu-footer-bar">
+        <span>v1.0.0 · PRESS ANY BUTTON</span>
+        <span>© 2026 HEART QUEST</span>
+      </div>
+    </section>
+
+    <!-- Chapter Selection Screen -->
+    <section id="chapter-screen" class="screen hidden">
+      <div class="chapter-wrap">
+        <div class="chapter-header">
+          <button id="btn-chapter-back" class="pixel-btn small secondary" type="button">← Back</button>
+          <h2>CHAPTER SELECTION</h2>
+          <div style="width:64px"></div>
+        </div>
+        <div class="chapter-cards">
+          <div class="chapter-card rpg-panel available">
+            <div class="chap-banner ch1">
+              <span class="chap-status open">AVAILABLE</span>
+              <h3>CHAPTER 1: THE BEGINNING OF FOREVER</h3>
+              <p>Restore the Heartlight across five handcrafted stages.</p>
+            </div>
+            <div id="stage-select-grid" class="stage-grid"></div>
+          </div>
+
+          <div id="chapter-2-card" class="chapter-card rpg-panel locked" role="button" tabindex="0">
+            <div class="chap-banner ch2">
+              <div class="lock-badge">🔒</div>
+              <span class="chap-status dev">UNDER DEVELOPMENT — NOT PLAYABLE YET</span>
+              <h3>CHAPTER 2: THE STARS WE FOLLOW</h3>
+              <p class="ch2-sub">COMING IN A FUTURE UPDATE</p>
+            </div>
+            <div class="ch2-mystery">
+              <span>✨ Explore the 5 Regions Beyond in post-Chapter-1 mode while Chapter 2’s story is in development...</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Game Screen -->
+    <section id="game-screen" class="screen hidden">
+      <div id="game-container">
+        <canvas id="game-canvas" width="384" height="216"></canvas>
+      </div>
+
+      <!-- Reference-Matched RPG HUD (Ref 2) -->
+      <div id="game-hud">
+        <div class="hud-top">
+          <div class="hud-left">
+            <div class="hud-card">
+              <div class="hud-crest-col">
+                <div class="hud-mini-crest">HEART<br/>QUEST</div>
+                <div id="hud-hearts" class="hud-heart-badge" title="Shared Hearts">
+                  <span class="hud-icon" data-ui-icon="heart">♥</span>
+                  <span id="heart-count">0</span>
+                </div>
+              </div>
+              <div class="hud-char-col">
+                <div id="hud-portraits-btn" class="hud-portraits" title="Switch Active Character (Tab)">
+                  <img id="hud-port-img-soufiane" class="hud-port-img active-char" src="assets/art/portraits/soufiane.jpg" alt="Soufiane" />
+                  <img id="hud-port-img-marwa" class="hud-port-img" src="assets/art/portraits/marwa.jpg" alt="Marwa" />
+                  <canvas id="hud-port-soufiane" class="hidden" width="24" height="24"></canvas>
+                  <canvas id="hud-port-marwa" class="hidden" width="24" height="24"></canvas>
+                </div>
+                <div id="hud-active-char" class="hud-subline" title="Location &amp; World Time">
+                  <span id="active-char-dot" class="char-dot soufiane"></span>
+                  <span id="active-char-name">Soufiane</span>
+                  <span class="hud-sep">·</span>
+                  <span id="hud-location">Ch.1 · Stage 1</span>
+                  <span class="hud-sep">·</span>
+                  <span id="hud-world-time">☀️ Morning</span>
+                </div>
+              </div>
+            </div>
+            <div id="dev-badge" class="hud-pill dev-pill hidden">DEV</div>
+          </div>
+
+          <button id="hud-quest-pill" class="hud-pill quest-pill" type="button" title="Open Quest Journal">
+            <span class="hud-icon" data-ui-icon="scroll">📜</span>
+            <span id="hud-quest-title">Explore the Meadow</span>
+            <span id="hud-quest-progress" class="quest-prog">0/3</span>
+          </button>
+
+          <div class="hud-right">
+            <button id="btn-hud-camera" class="hud-icon-btn" type="button" title="Photo Mode" data-ui-icon="camera">📷</button>
+            <button id="btn-hud-map" class="hud-icon-btn" type="button" title="World Map &amp; Fast Travel" data-ui-icon="map">🗺</button>
+            <button id="btn-hud-home" class="hud-icon-btn" type="button" title="Our Little Home" data-ui-icon="home">🏡</button>
+            <button id="btn-hud-minigames" class="hud-icon-btn" type="button" title="Mini-Games">🎮</button>
+            <button id="btn-hud-memories" class="hud-icon-btn" type="button" title="Our Little Memories">📸</button>
+            <button id="btn-hud-inventory" class="hud-icon-btn" type="button" title="Inventory" data-ui-icon="bag">🎒</button>
+            <button id="btn-call-companion" class="hud-icon-btn" type="button" title="Call Companion Closer">💞</button>
+            <button id="btn-emote-menu" class="hud-icon-btn" type="button" title="Emotes &amp; Actions">💌</button>
+            <button id="btn-mute" class="hud-icon-btn" type="button" title="Toggle Sound" data-ui-icon="music">🔊</button>
+            <button id="btn-pause" class="hud-icon-btn" type="button" title="Pause (ESC)" data-ui-icon="pause">⏸</button>
+          </div>
+        </div>
+
+        <!-- Home Mode Floating Bar -->
+        <div id="home-edit-bar" class="home-edit-bar hidden">
+          <span>🏡 Home</span>
+          <button id="btn-home-edit" class="pixel-btn small" type="button">🪑 Decorate</button>
+          <button id="btn-home-cook" class="pixel-btn small" type="button">🍳 Kitchen</button>
+          <button id="btn-home-garden" class="pixel-btn small" type="button">🌱 Garden</button>
+          <button id="btn-home-daily" class="pixel-btn small" type="button">📬 Daily</button>
+          <button id="btn-home-sleep" class="pixel-btn small" type="button">🛏️ Sleep</button>
+          <button id="btn-home-bedding" class="pixel-btn small" type="button">🎨 Bed</button>
+          <button id="btn-home-mail" class="pixel-btn small" type="button">💌 Mail</button>
+          <button id="btn-home-rest" class="pixel-btn small" type="button">🔥 Rest</button>
+          <button id="btn-home-exit" class="pixel-btn small secondary" type="button">🚪 Exit</button>
+        </div>
+
+        <div id="dev-hud" class="hidden">
+          <div>FPS: <span id="dev-hud-fps">60</span></div>
+          <div>POS: <span id="dev-hud-pos">0, 0</span></div>
+          <div>MAP: <span id="dev-hud-map">stage1</span></div>
+          <div>CHAR: <span id="dev-hud-char">soufiane</span></div>
+          <div>ANIM: <span id="dev-hud-anim">idle_s</span></div>
+          <div>STATE: <span id="dev-hud-state">free</span></div>
+        </div>
+      </div>
+
+      <!-- Emote & Contextual Interaction Picker -->
+      <div id="emote-picker" class="emote-picker hidden" role="menu">
+        <div class="picker-section-title">Emotes</div>
+        <div class="picker-row">
+          <button class="emote-btn" data-emote="love" type="button" title="Love">❤️</button>
+          <button class="emote-btn" data-emote="hug" type="button" title="Hug">🫂</button>
+          <button class="emote-btn" data-emote="kiss" type="button" title="Kiss">💋</button>
+          <button class="emote-btn" data-emote="flower" type="button" title="Flower">🌸</button>
+          <button class="emote-btn" data-emote="sparkle" type="button" title="Sparkle">✨</button>
+          <button class="emote-btn" data-emote="letter" type="button" title="Love Letter">💌</button>
+        </div>
+        <div class="picker-section-title">Together Actions</div>
+        <div class="picker-actions">
+          <button id="btn-ctx-holdhands" class="pixel-btn small" type="button">🤝 Hold Hands</button>
+          <button id="btn-ctx-forehead" class="pixel-btn small" type="button">😘 Forehead Kiss</button>
+          <button id="btn-ctx-comfort" class="pixel-btn small" type="button">💞 Comfort</button>
+          <button id="btn-ctx-sit" class="pixel-btn small" type="button">🪑 Sit Together</button>
+          <button id="btn-ctx-flower" class="pixel-btn small" type="button">🌷 Give Flower</button>
+          <button id="btn-ctx-wave" class="pixel-btn small" type="button">👋 Wave</button>
+          <button id="btn-ctx-letter" class="pixel-btn small" type="button">📜 Read Letter</button>
+          <button id="btn-ctx-pet" class="pixel-btn small" type="button">🐾 Pet Mochi</button>
+        </div>
+      </div>
+
+      <!-- RPG Dialogue Box -->
+      <div id="dialogue-box" class="dialogue-box rpg-panel hidden" role="dialog" aria-live="polite">
+        <div class="dialogue-portrait-wrap">
+          <img id="dialogue-portrait-img" class="dialogue-portrait-img hidden" src="assets/art/portraits/soufiane.jpg" alt="" />
+          <canvas id="dialogue-portrait" width="48" height="48"></canvas>
+          <span id="dialogue-expr-badge" class="dialogue-expr-badge">neutral</span>
+        </div>
+        <div class="dialogue-body">
+          <div class="dialogue-head-row">
+            <div id="dialogue-speaker" class="dialogue-speaker">Soufiane</div>
+            <div class="dialogue-tools">
+              <button id="btn-dlg-speed" class="dlg-mini-btn" type="button" title="Toggle Text Speed">1x</button>
+              <button id="btn-dlg-history" class="dlg-mini-btn" type="button" title="Recent Dialogue">History</button>
+              <button id="btn-dlg-skip" class="dlg-mini-btn" type="button" title="Skip Dialogue">Skip ⏭</button>
+            </div>
+          </div>
+          <p id="dialogue-text" class="dialogue-text"></p>
+          <div id="dialogue-choices" class="dialogue-choices hidden"></div>
+          <button id="btn-dialogue-next" class="pixel-btn small primary" type="button">Continue ▾</button>
+        </div>
+      </div>
+
+      <!-- Contextual Interaction Prompt -->
+      <button id="context-prompt" class="context-prompt hidden" type="button">
+        <span class="context-key">E</span>
+        <span id="context-prompt-text">Talk to Marwa</span>
+      </button>
+
+      <!-- Toast Notifications -->
+      <div id="toast-container" aria-live="polite"></div>
+
+      <!-- Mobile Touch Controls -->
+      <div id="mobile-controls" class="mobile-controls">
+        <div id="joystick-zone" class="joystick-zone">
+          <div id="joystick-base" class="joystick-base">
+            <span class="joy-dir up">▲</span>
+            <span class="joy-dir down">▼</span>
+            <span class="joy-dir left">◀</span>
+            <span class="joy-dir right">▶</span>
+            <div id="joystick-knob" class="joystick-knob"></div>
+          </div>
+        </div>
+
+        <div id="action-buttons" class="action-buttons">
+          <button id="btn-act-switch" class="action-btn mini" type="button" aria-label="Switch Character">
+            <span class="act-icon">🔄</span><span class="act-lbl">SWAP</span>
+          </button>
+          <button id="btn-act-dance" class="action-btn" type="button" aria-label="Dance Together">
+            <span class="act-icon">💃</span><span class="act-lbl">DANCE</span>
+          </button>
+          <button id="btn-act-blowkiss" class="action-btn" type="button" aria-label="Blow a Kiss">
+            <span class="act-icon">💕</span><span class="act-lbl">BLOW</span>
+          </button>
+          <button id="btn-act-hug" class="action-btn" type="button" aria-label="Hug">
+            <span class="act-icon">🫂</span><span class="act-lbl">HUG</span>
+          </button>
+          <button id="btn-act-kiss" class="action-btn romantic" type="button" aria-label="Kiss">
+            <span class="act-icon">💋</span><span class="act-lbl">KISS</span>
+          </button>
+          <button id="btn-act-interact" class="action-btn primary" type="button" aria-label="Interact">
+            <span class="act-icon">✨</span><span class="act-lbl">ACT</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 1 Completion Screen -->
+    <section id="ending-screen" class="screen hidden">
+      <div class="ending-wrap rpg-panel">
+        <canvas id="ending-art-canvas" width="240" height="120"></canvas>
+        <div class="ending-kicker">CHAPTER 1 COMPLETE</div>
+        <h2 class="ending-title">THE BEGINNING OF FOREVER</h2>
+        <p class="ending-quote">“Five mysterious stars now shimmer above the Heartlight...”</p>
+        <div id="ending-stats" class="ending-stats"></div>
+        <div class="ending-ch2-preview">
+          <span>🔒 <strong>CHAPTER 2: THE STARS WE FOLLOW</strong> — UNDER DEVELOPMENT · <em>Explore the 5 Regions Beyond now!</em></span>
+        </div>
+        <div class="menu-row">
+          <button id="btn-ending-home" class="pixel-btn primary" type="button">🏡 Visit Our Home</button>
+          <button id="btn-ending-worldmap" class="pixel-btn accent" type="button">🗺 Explore the Island</button>
+          <button id="btn-ending-memories" class="pixel-btn" type="button">📸 Memories Album</button>
+          <button id="btn-ending-chapters" class="pixel-btn primary" type="button">📖 Chapters</button>
+          <button id="btn-ending-menu" class="pixel-btn secondary" type="button">🏠 Main Menu</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pause Modal -->
+    <div id="pause-modal" class="modal-backdrop hidden">
+      <div class="modal-card rpg-panel">
+        <h2>PAUSED ❤️</h2>
+        <div class="modal-stack">
+          <button id="btn-resume" class="pixel-btn primary" type="button">▶ Resume</button>
+          <button id="btn-open-worldmap" class="pixel-btn accent" type="button">🗺 World Map &amp; Fast Travel</button>
+          <button id="btn-open-memories" class="pixel-btn" type="button">📸 Our Little Memories</button>
+          <button id="btn-open-photoalbum" class="pixel-btn" type="button">📷 Photo Album</button>
+          <button id="btn-open-home" class="pixel-btn" type="button">🏡 Our Little Home</button>
+          <button id="btn-open-custom" class="pixel-btn" type="button">🎨 Customize Characters</button>
+          <button id="btn-open-pet" class="pixel-btn" type="button">🐾 Pet Companion</button>
+          <button id="btn-open-minigames" class="pixel-btn" type="button">🎮 Mini-Games</button>
+          <button id="btn-open-events" class="pixel-btn" type="button">🎉 Festivals &amp; Events</button>
+          <button id="btn-open-achievements" class="pixel-btn" type="button">🏆 Achievements &amp; Fish</button>
+          <button id="btn-open-quests" class="pixel-btn" type="button">📜 Journal</button>
+          <button id="btn-open-inventory" class="pixel-btn" type="button">🎒 Inventory</button>
+          <button id="btn-char-select" class="pixel-btn" type="button">💞 Interactions</button>
+          <button id="btn-pause-settings" class="pixel-btn secondary" type="button">⚙ Settings</button>
+          <button id="btn-pause-dev" class="pixel-btn accent" type="button">🛠 Developer Panel</button>
+          <button id="btn-save-game" class="pixel-btn" type="button">💾 Save Game</button>
+          <button id="btn-return-menu" class="pixel-btn danger" type="button">🏠 Main Menu</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Photo Mode Overlay -->
+    <div id="photo-mode-overlay" class="modal-backdrop hidden">
+      <div class="modal-card rpg-panel wide">
+        <div class="modal-header">
+          <h2>PHOTOGRAPHY MODE 📷</h2>
+          <div style="display:flex;gap:6px;">
+            <button id="btn-photo-hide-hud" class="pixel-btn small secondary" type="button">👁 Hide Controls</button>
+            <button id="btn-photo-close" class="pixel-btn small secondary" type="button">✕</button>
+          </div>
+        </div>
+        <div class="scrapbook-art-frame">
+          <canvas id="photo-preview-canvas" width="320" height="180" style="width:100%;max-width:340px;height:auto;"></canvas>
+        </div>
+        <div id="photo-controls-panel">
+          <div class="dev-row">
+            <button id="btn-photo-zoom-in" class="pixel-btn small" type="button">🔍+</button>
+            <button id="btn-photo-zoom-out" class="pixel-btn small" type="button">🔍-</button>
+            <button id="btn-photo-center" class="pixel-btn small" type="button">🎯 Center</button>
+            <button id="btn-photo-album" class="pixel-btn small secondary" type="button">🖼 Album</button>
+            <button id="btn-photo-snap" class="pixel-btn small primary" type="button">📸 Capture</button>
+          </div>
+          <div class="dev-row">
+            <label for="photo-pose-select">Pose:</label>
+            <select id="photo-pose-select">
+              <option value="standing">Standing Together</option>
+              <option value="holdhands">Holding Hands</option>
+              <option value="hug">Warm Hug</option>
+              <option value="sit">Sitting Together</option>
+              <option value="wave">Waving</option>
+              <option value="dance">Dancing</option>
+              <option value="sky">Looking at Sky</option>
+              <option value="backtoback">Back-to-Back</option>
+              <option value="celebrate">Celebration</option>
+              <option value="pet">With Mochi</option>
+            </select>
+            <label for="photo-expr-select">Expr:</label>
+            <select id="photo-expr-select">
+              <option value="happy">Happy</option>
+              <option value="blush">Blush</option>
+              <option value="surprised">Surprised</option>
+              <option value="neutral">Calm</option>
+            </select>
+          </div>
+          <div class="dev-row">
+            <label for="photo-frame-select">Frame:</label>
+            <select id="photo-frame-select">
+              <option value="polaroid">Polaroid</option>
+              <option value="heartlight">Heartlight Pink</option>
+              <option value="postcard">Golden Postcard</option>
+              <option value="none">None</option>
+            </select>
+            <label for="photo-filter-select">Filter:</label>
+            <select id="photo-filter-select">
+              <option value="none">Natural</option>
+              <option value="vintage">Vintage</option>
+              <option value="sunset">Warm Sunset</option>
+              <option value="pastel">Soft Pastel</option>
+            </select>
+            <label for="photo-sticker-select">Stickers:</label>
+            <select id="photo-sticker-select">
+              <option value="hearts">❤️</option>
+              <option value="flowers">🌸</option>
+              <option value="stars">✨</option>
+              <option value="none">None</option>
+            </select>
+          </div>
+          <div class="dev-row">
+            <label for="photo-caption-input">Caption:</label>
+            <input id="photo-caption-input" type="text" maxlength="42" placeholder="Write a cute caption..." />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Photo Album Modal -->
+    <div id="photo-album-modal" class="modal-backdrop hidden">
+      <div class="modal-card rpg-panel wide">
+        <div class="modal-header">
+          <h2>PHOTO ALBUM 🖼</h2>
+          <button id="btn-close-album" class="pixel-btn small secondary" type="button">✕</button>
+        </div>
+        <div id="photo-album-grid" class="quest-list"></div>
+      </div>
+    </div>
+
+    <!-- World Map & Fast Travel Modal (Enchanted Storybook Atlas) -->
+    <div id="world-map-modal" class="modal-backdrop hidden">
+      <div class="modal-card rpg-panel wide wmap-atlas-card">
+        <div class="modal-header wmap-atlas-header">
+          <div>
+            <h2>THE WORLD ATLAS</h2>
+            <div id="world-map-journal-bar" class="wmap-journal-bar"></div>
+          </div>
+          <div style="display:flex;gap:5px;align-items:center;">
+            <button id="btn-wmap-zin" class="pixel-btn small" type="button" title="Zoom In">+</button>
+            <button id="btn-wmap-zout" class="pixel-btn small" type="button" title="Zoom Out">−</button>
+            <button id="btn-close-wmap" class="pixel-btn small secondary" type="button" title="Close">✕</button>
+          </div>
+        </div>
+        <div id="world-map-stage" class="world-map-stage wmap-atlas-stage">
+          <div id="world-map-pins" class="world-map-pins wmap-atlas-pins">
+            <img id="world-map-bg-img" class="wmap-atlas-bg" alt="Heart Quest World Atlas" />
+            <div id="world-map-pin-layer" class="wmap-pin-layer"></div>
+          </div>
+        </div>
+        <div id="world-map-info" class="wmap-info-card wmap-journal-panel"></div>
+      </div>
+    </div>
+
+    <!-- Cooking Modal -->
+    <div id="cooking-modal" class="modal-backdrop hidden">
+      <div class="modal-card rpg-panel wide">
+        <div class="modal-header">
+          <h2>COZY KITCHEN 🍳</h2>
+          <button id="btn-close-cooking" class="pixel-btn small secondary" type="button">✕</button>
+        </div>
+        <div id="cooking-list" class="quest-list"></div>
+      </div>
+    </div>
+
+    <!-- Gardening Modal -->
+    <div id="gardening-modal" class="modal-backdrop hidden">
+      <div class="modal-card rpg-panel wide">
+        <div class="modal-header">
+          <h2>HOME GARDEN 🌱</h2>
+          <button id="btn-close-garden" class="pixel-btn small secondary" type="button">✕</button>
+        </div>
+        <div class="dev-row">
+          <label for="garden-seed-select">Select Seed:</label>
+          <select id="garden-seed-select"></select>
+        </div>
+        <div id="garden-grid" class="inventory-grid"></div>
+      </div>
+    </div>
+
+    <!-- Daily Activities & Mailbox Modal -->
+    <div id="daily-modal" class="modal-backdrop hidden">
+      <div class="modal-card rpg-panel wide">
+        <div class="modal-header">
+          <h2>COZY DAILY LIFE 📬</h2>
+          <button id="btn-close-daily" class="pixel-btn small secondary" type="button">✕</button>
+        </div>
+        <div id="daily-list" class="quest-list"></div>
+      </div>
+    </div>
+
+    <!-- Festivals & Event Calendar Modal -->
+    <div id="events-modal" class="modal-backdrop hidden">
+      <div class="modal-card rpg-panel wide">
+        <div class="modal-header">
+          <h2>FESTIVALS &amp; EVENTS 🎉</h2>
+          <button id="btn-close-events" class="pixel-btn small secondary" type="button">✕</button>
+        </div>
+        <div id="events-list" class="quest-list"></div>
+      </div>
+    </div>
+
+    <!-- Achievements & Collection Journal Modal -->
+    <div id="achievements-modal" class="modal-backdrop hidden">
+      <div class="modal-card rpg-panel wide">
+        <div class="modal-header">
+          <h2>ACHIEVEMENTS &amp; JOURNALS 🏆</h2>
+          <button id="btn-close-ach" class="pixel-btn small secondary" type="button">✕</button>
+        </div>
+        <div class="tab-bar">
+          <button class="tab-btn active" data-atab="ach" type="button">Achievements</button>
+          <button class="tab-btn" data-atab="fish" type="button">Fish Journal</button>
+          <button class="tab-btn" data-atab="coll" type="button">Collection</button>
+        </div>
+        <div id="ach-list" class="quest-list"></div>
+      </div>
+    </div>
+
+    <!-- Snowman Customization Modal -->
+    <div id="snowman-modal" class="modal-backdrop hidden">
+      <div class="modal-card rpg-panel">
+        <div class="modal-header">
+          <h2>BUILD A SNOWMAN ☃️</h2>
+          <button id="btn-close-snowman" class="pixel-btn small secondary" type="button">✕</button>
+        </div>
+        <div class="dev-row">
+          <label for="snow-hat">Hat:</label>
+          <select id="snow-hat">
+            <option value="tophat">Cozy Top Hat 🎩</option>
+            <option value="beanie">Pink Beanie 🧶</option>
+            <option value="crown">Flower Crown 🌸</option>
+          </select>
+        </div>
+        <div class="dev-row">
+          <label for="snow-scarf">Scarf:</label>
+          <select id="snow-scarf">
+            <option value="#ff5c8d">Rose Pink</option>
+            <option value="#70a1ff">Winter Blue</option>
+            <option value="#ffd166">Golden Sun</option>
+          </select>
+        </div>
+        <button id="btn-save-snowman" class="pixel-btn primary" type="button">☃️ Build Together!</button>
+      </div>
+    </div>
+
+    
+    <!-- Starfall Observatory: The Constellation of Two Hearts -->
+    <div id="observatory-modal" class="modal-backdrop hidden obs-backdrop">
+      <div class="obs-shell">
+        <div class="obs-header">
+          <div>
+            <h2>THE CONSTELLATION OF TWO HEARTS</h2>
+            <div id="obs-prog-pill" class="obs-prog-pill">Stars 0/6 · 🔭 0/4</div>
+          </div>
+          <div class="obs-header-btns">
+            <button id="btn-obs-mode" class="pixel-btn small" type="button">🌌 View Sky Together</button>
+            <button id="btn-obs-hint" class="pixel-btn small" type="button">💡 Hint</button>
+            <button id="btn-obs-journal" class="pixel-btn small" type="button">📓 Journal</button>
+            <button id="btn-obs-close" class="pixel-btn small secondary" type="button">✕ Exit</button>
+          </div>
+        </div>
+        <div class="obs-canvas-wrap">
+          <canvas id="obs-sky-canvas" width="1088" height="608"></canvas>
+          <div id="obs-dialogue-box" class="obs-overlay-card hidden">
+            <div id="obs-dlg-speaker" class="obs-speaker">Marwa</div>
+            <p id="obs-dlg-text" class="obs-dlg-text"></p>
+            <button id="btn-obs-dlg-next" class="pixel-btn small primary" type="button">Continue ✨</button>
+          </div>
+          <div id="obs-wish-box" class="obs-overlay-card obs-wish-card hidden">
+            <div class="obs-speaker">🌠 MAKE A WISH</div>
+            <p class="obs-dlg-text">A bright shooting star crosses the night sky. Choose a wish together:</p>
+            <div class="obs-wish-grid">
+              <button class="pixel-btn small primary obs-wish-btn" data-wish="More adventures together." type="button">✨ More adventures together.</button>
+              <button class="pixel-btn small primary obs-wish-btn" data-wish="A peaceful home." type="button">🏡 A peaceful home.</button>
+              <button class="pixel-btn small primary obs-wish-btn" data-wish="A sky full of memories." type="button">🌌 A sky full of memories.</button>
+              <button class="pixel-btn small primary obs-wish-btn" data-wish="Something just for us." type="button">💞 Something just for us.</button>
+            </div>
+          </div>
+        </div>
+        <div class="obs-footer">
+          <strong id="obs-info-title">Trace the Twin Hearts</strong>
+          <span id="obs-info-body">Find star 1 of 6 to begin connecting the constellation.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Constellation Puzzle Modal -->
+    <div id="constellation-modal" class="modal-backdrop hidden">
+      <div class="modal-card rpg-panel wide">
+        <div class="modal-header">
+          <h2>OBSERVATORY CONSTELLATIONS 🌌</h2>
+          <button id="btn-close-const" class="pixel-btn small secondary" type="button">✕</button>
+        </div>
+        <p id="const-desc" style="font-size:12px;margin:0 0 8px;">Tap stars 1 → 2 → 3 → 4 in order to trace the constellation!</p>
+        <div id="const-sky" class="const-sky"></div>
+      </div>
+    </div>
+
+    <!-- Postgame Stars Finale Preview Modal -->
+    <div id="postgame-modal" class="modal-backdrop hidden">
+      <div class="modal-card rpg-panel" style="text-align:center;">
+        <div style="font-size:28px;">✨ ⭐ 🌟 💫 ✨</div>
+        <h2>SOME STORIES HAVE ONLY JUST BEGUN…</h2>
+        <p style="font-size:12.5px;">Five stars align above the Heartlight. A distant silhouette shimmers beyond the horizon.</p>
+        <div class="ending-ch2-preview">
+          <strong>CHAPTER 2 — THE STARS WE FOLLOW</strong><br />
+          <span>UNDER DEVELOPMENT · NOT PLAYABLE YET</span>
+        </div>
+        <button id="btn-close-postgame" class="pixel-btn primary" type="button" style="margin-top:10px;">Continue Exploring ❤️</button>
+      </div>
+    </div>
+
+    <!-- Memories Album Modal ("OUR LITTLE MEMORIES ❤️") -->
+    <div id="memories-modal" class="modal-backdrop hidden">
+      <div class="modal-card rpg-panel wide scrapbook-card">
+        <div class="modal-header">
+          <h2>OUR LITTLE MEMORIES</h2>
+          <button id="btn-close-memories" class="pixel-btn small secondary" type="button">✕</button>
+        </div>
+        <div class="scrapbook-ribbon-wrap">
+          <span>🎀</span>
+          <div class="scrapbook-ribbon">OUR LITTLE MEMORIES</div>
+          <span>🎀</span>
+        </div>
+        <div id="scrapbook-page" class="scrapbook-page">
+          <div class="scrapbook-top">
+            <span id="mem-page-num" class="mem-badge">Memory #01</span>
+            <span id="mem-page-sticker" class="mem-sticker">🌸</span>
+            <span id="mem-page-date" class="mem-date">Locked</span>
+          </div>
+          <div class="scrapbook-photo-stage">
+            <div class="scrapbook-art-frame">
+              <img id="mem-art-img" class="mem-art-img" src="assets/art/locations/heartlight_island.jpg" alt="Memory illustration" />
+              <canvas id="mem-art-canvas" class="hidden" width="200" height="100"></canvas>
+            </div>
+            <div class="mem-hanging-tag">
+              <span class="mem-tag-kicker">Keepsake</span>
+              <span id="mem-page-item" class="mem-tag-value">???</span>
+            </div>
+          </div>
+          <h3 id="mem-page-title" class="mem-title">Locked Memory</h3>
+          <p id="mem-page-narrative" class="mem-narrative"></p>
+          <blockquote id="mem-page-quote" class="mem-quote"></blockquote>
+          <div class="mem-item-row">
+            <span style="font-weight:700;">🌸 Scrapbook Keepsake</span>
+            <button id="btn-mem-fav" class="pixel-btn small secondary" type="button">🤍 Favorite</button>
+          </div>
+        </div>
+        <div class="scrapbook-nav">
+          <button id="btn-mem-prev" class="pixel-btn small secondary" type="button">◀ Prev Page</button>
+          <div style="display:flex;flex-direction:column;align-items:center;gap:4px;">
+            <span id="mem-page-indicator" class="mem-page-indicator">Page 01 / 05</span>
+            <div id="mem-dots" class="mem-dots"></div>
+          </div>
+          <button id="btn-mem-next" class="pixel-btn small primary" type="button">Next Page ▶</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Character Customization Modal (Ref 6) -->
+    <div id="custom-modal" class="modal-backdrop hidden">
+      <div class="modal-card rpg-panel wide">
+        <div class="modal-header">
+          <h2>CUSTOMIZE LOOKS</h2>
+          <button id="btn-close-custom" class="pixel-btn small secondary" type="button">✕</button>
+        </div>
+        <div class="custom-top-bar">
+          <button id="btn-cust-soufiane" class="tab-btn active" type="button">♥ Soufiane</button>
+          <button id="btn-cust-marwa" class="tab-btn" type="button">Marwa</button>
+          <button id="btn-cust-sets" class="tab-btn" type="button">Couple Sets</button>
+        </div>
+        <div class="custom-body-sheet">
+          <div class="custom-body">
+            <div class="custom-preview-col">
+              <div class="custom-preview-stage">
+                <button id="btn-cust-rot-l" class="cust-rot-btn left" type="button" title="Rotate Left">&lt;</button>
+                <canvas id="custom-preview-canvas" width="64" height="64"></canvas>
+                <button id="btn-cust-rot-r" class="cust-rot-btn right" type="button" title="Rotate Right">&gt;</button>
+              </div>
+              <span id="custom-preview-label" class="custom-lbl">Soufiane</span>
+              <div style="display:flex;gap:5px;flex-wrap:wrap;justify-content:center;">
+                <button id="btn-cust-flip" class="pixel-btn small secondary hidden" type="button">↻ Rotate</button>
+                <button id="btn-cust-reset" class="pixel-btn small secondary" type="button">↺ Reset Look</button>
+              </div>
+            </div>
+            <div id="custom-options-panel" class="custom-options-panel"></div>
+          </div>
+          <div class="custom-footer-actions">
+            <button id="btn-cust-save" class="pixel-btn small sage" type="button">✓ Save Changes</button>
+            <button id="btn-cust-cancel" class="pixel-btn small secondary" type="button">✕ Cancel</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Home Furniture Editor Modal -->
+    <div id="home-modal" class="modal-backdrop hidden">
+      <div class="modal-card rpg-panel wide">
+        <div class="modal-header">
+          <h2>OUR LITTLE HOME 🏡</h2>
+          <button id="btn-close-home" class="pixel-btn small secondary" type="button">✕</button>
+        </div>
+        <div id="home-cat-tabs" class="tab-bar"></div>
+        <div id="home-catalog-grid" class="inventory-grid"></div>
+        <div class="modal-subhead">Placed Furniture (Tap to Rotate / Move / Remove)</div>
+        <div id="home-placed-list" class="quest-list"></div>
+      </div>
+    </div>
+
+    <!-- Pet Companion Modal -->
+    <div id="pet-modal" class="modal-backdrop hidden">
+      <div class="modal-card rpg-panel wide">
+        <div class="modal-header">
+          <h2>LITTLE PET COMPANION 🐾</h2>
+          <button id="btn-close-pet" class="pixel-btn small secondary" type="button">✕</button>
+        </div>
+        <div class="dev-row">
+          <label for="pet-name-input">Pet Name:</label>
+          <input id="pet-name-input" type="text" maxlength="16" value="Mochi" />
+          <button id="btn-pet-rename" class="pixel-btn small primary" type="button">Save</button>
+        </div>
+        <div class="dev-row">
+          <label for="pet-rest-select">Resting Spot:</label>
+          <select id="pet-rest-select">
+            <option value="fireplace">By the Fireplace 🔥</option>
+            <option value="rug">On the Heart Rug 🧶</option>
+            <option value="window">By the Window 🪟</option>
+          </select>
+        </div>
+        <div class="modal-subhead">Pet Cosmetics</div>
+        <div id="pet-cosmetic-grid" class="inventory-grid"></div>
+        <div class="menu-row" style="margin-top:8px">
+          <button id="btn-pet-treat" class="pixel-btn small accent" type="button">🍓 Feed Berry</button>
+          <button id="btn-pet-fetch" class="pixel-btn small primary" type="button">🧶 Play Fetch</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mini-Games Hub Modal -->
+    <div id="minigames-hub-modal" class="modal-backdrop hidden">
+      <div class="modal-card rpg-panel wide">
+        <div class="modal-header">
+          <h2>ISLAND MINI-GAMES 🎮</h2>
+          <button id="btn-close-mghub" class="pixel-btn small secondary" type="button">✕</button>
+        </div>
+        <div class="quest-list">
+          <div class="quest-item">
+            <div class="quest-item-head"><span>🎣 Regional Fishing</span><button class="pixel-btn small primary mg-launch" data-mg="fishing" type="button">Play</button></div>
+            <p>Catch region-specific fish for your Fish Journal!</p>
+          </div>
+          <div class="quest-item">
+            <div class="quest-item-head"><span>🌷 Flower Picking Challenge</span><button class="pixel-btn small primary mg-launch" data-mg="flowers" type="button">Play</button></div>
+            <p>Gather blooming meadow &amp; rare flowers before the timer ends!</p>
+          </div>
+          <div class="quest-item">
+            <div class="quest-item-head"><span>❄️ Cozy Snowball Toss</span><button class="pixel-btn small primary mg-launch" data-mg="snowball" type="button">Play</button></div>
+            <p>Hit festive snow targets to earn Winter Cocoa!</p>
+          </div>
+          <div class="quest-item">
+            <div class="quest-item-head"><span>🙈 Cozy Hide &amp; Seek</span><button class="pixel-btn small primary mg-launch" data-mg="hideseek" type="button">Play</button></div>
+            <p>Spot where your companion is hiding among the bushes!</p>
+          </div>
+          <div class="quest-item">
+            <div class="quest-item-head"><span>🃏 Starlight Memory Match</span><button class="pixel-btn small primary mg-launch" data-mg="memory" type="button">Play</button></div>
+            <p>Match all 4 pairs of island symbols!</p>
+          </div>
+          <div class="quest-item">
+            <div class="quest-item-head"><span>🦋 Butterfly Chase</span><button class="pixel-btn small primary mg-launch" data-mg="butterfly" type="button">Play</button></div>
+            <p>Catch rare island butterflies!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Active Mini-Game Modal -->
+    <div id="minigame-modal" class="modal-backdrop hidden">
+      <div class="modal-card rpg-panel wide">
+        <div class="modal-header">
+          <h2 id="mg-title">Mini-Game</h2>
+          <button id="btn-close-mg" class="pixel-btn small secondary" type="button">✕</button>
+        </div>
+        <p id="mg-desc" style="font-size:12px;margin:0 0 8px;"></p>
+        <div id="mg-area" class="mg-area"></div>
+      </div>
+    </div>
+
+    <!-- Character & Interactions Modal -->
+    <div id="char-modal" class="modal-backdrop hidden">
+      <div class="modal-card rpg-panel wide">
+        <div class="modal-header">
+          <h2>SOUFIANE &amp; MARWA 💞</h2>
+          <button id="btn-close-char" class="pixel-btn small secondary" type="button">✕</button>
+        </div>
+        <div class="char-grid">
+          <button id="btn-select-soufiane" class="char-card" type="button">
+            <div class="char-badge soufiane">S</div>
+            <strong>Soufiane</strong>
+            <span>Playful, curious, affectionate</span>
+          </button>
+          <button id="btn-select-marwa" class="char-card" type="button">
+            <div class="char-badge marwa">M</div>
+            <strong>Marwa</strong>
+            <span>Sweet, clever, teasing</span>
+          </button>
+        </div>
+        <div class="modal-subhead">Together Interactions</div>
+        <div class="dev-grid">
+          <button id="btn-mod-hug" class="pixel-btn small" type="button">🫂 Hug</button>
+          <button id="btn-mod-kiss" class="pixel-btn small romantic" type="button">💋 Kiss</button>
+          <button id="btn-mod-forehead" class="pixel-btn small romantic" type="button">😘 Forehead Kiss</button>
+          <button id="btn-mod-blow" class="pixel-btn small" type="button">💕 Blow Kiss</button>
+          <button id="btn-mod-dance" class="pixel-btn small" type="button">💃 Dance</button>
+          <button id="btn-mod-hold" class="pixel-btn small" type="button">🤝 Hold Hands</button>
+          <button id="btn-mod-sit" class="pixel-btn small" type="button">🪑 Sit Together</button>
+          <button id="btn-mod-flower" class="pixel-btn small" type="button">🌷 Give Flower</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quest Journal Modal -->
+    <div id="quest-modal" class="modal-backdrop hidden">
+      <div class="modal-card rpg-panel wide">
+        <div class="modal-header">
+          <h2>ADVENTURE JOURNAL 📜</h2>
+          <button id="btn-close-quests" class="pixel-btn small secondary" type="button">✕</button>
+        </div>
+        <div class="tab-bar">
+          <button class="tab-btn active" data-jtab="main" type="button">Main Quests</button>
+          <button class="tab-btn" data-jtab="side" type="button">Side Quests</button>
+          <button class="tab-btn" data-jtab="done" type="button">Completed</button>
+          <button class="tab-btn" data-jtab="memories" type="button">Memories</button>
+        </div>
+        <div id="quest-list" class="quest-list"></div>
+      </div>
+    </div>
+
+    <!-- Inventory Modal (Ref 4) -->
+    <div id="inventory-modal" class="modal-backdrop hidden">
+      <div class="modal-card rpg-panel wide">
+        <div class="modal-header">
+          <h2>INVENTORY</h2>
+          <button id="btn-close-inventory" class="pixel-btn small secondary" type="button">✕</button>
+        </div>
+        <div id="inv-cat-tabs" class="tab-bar">
+          <button class="tab-btn active" data-icat="All" type="button">ITEMS</button>
+          <button class="tab-btn" data-icat="Special" type="button">QUEST</button>
+          <button class="tab-btn" data-icat="Stars" type="button">EQUIP</button>
+          <button class="tab-btn" data-icat="Materials" type="button">RESOURCES</button>
+          <button class="tab-btn" data-icat="Flowers" type="button">FLOWERS</button>
+          <button class="tab-btn" data-icat="Food" type="button">FOOD</button>
+        </div>
+        <div class="inv-folder-sheet">
+          <div id="inventory-grid" class="inventory-grid"></div>
+          <div id="inv-preview-pane" class="inv-preview-pane">
+            <div class="inv-preview-left">
+              <div class="inv-preview-icon">🎒</div>
+              <div class="inv-preview-meta">
+                <strong>Select an item</strong>
+                <span style="font-size:11.5px;color:var(--muted-violet);">Tap any item in your satchel to inspect its details.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Settings Modal -->
+    <div id="settings-modal" class="modal-backdrop hidden">
+      <div class="modal-card rpg-panel wide">
+        <div class="modal-header">
+          <h2>SETTINGS ⚙</h2>
+          <button id="btn-close-settings" class="pixel-btn small secondary" type="button">✕</button>
+        </div>
+        <div class="settings-body">
+          <div class="setting-row">
+            <label for="set-master-vol">Master Volume</label>
+            <input id="set-master-vol" type="range" min="0" max="1" step="0.05" value="0.8" />
+          </div>
+          <div class="setting-row">
+            <label for="set-music-vol">Music Volume</label>
+            <input id="set-music-vol" type="range" min="0" max="1" step="0.05" value="0.5" />
+          </div>
+          <div class="setting-row">
+            <label for="set-sfx-vol">SFX Volume</label>
+            <input id="set-sfx-vol" type="range" min="0" max="1" step="0.05" value="0.8" />
+          </div>
+          <div class="setting-row">
+            <label for="set-ambient-vol">Ambient Volume</label>
+            <input id="set-ambient-vol" type="range" min="0" max="1" step="0.05" value="0.55" />
+          </div>
+          <div class="setting-row">
+            <label for="set-music-toggle">Background Music</label>
+            <input id="set-music-toggle" type="checkbox" checked />
+          </div>
+          <div class="setting-row">
+            <label for="set-gfx-quality">Graphics Quality</label>
+            <select id="set-gfx-quality">
+              <option value="high">High (Glow &amp; Lighting)</option>
+              <option value="medium">Medium</option>
+              <option value="low">Low (Battery Saver)</option>
+            </select>
+          </div>
+          <div class="setting-row">
+            <label for="set-anim-quality">Particles &amp; Ambient</label>
+            <select id="set-anim-quality">
+              <option value="high">Full (Petals, Fireflies, Birds)</option>
+              <option value="low">Reduced</option>
+            </select>
+          </div>
+          <div class="setting-row">
+            <label for="set-joy-pos">Joystick Side</label>
+            <select id="set-joy-pos">
+              <option value="left">Left (Default)</option>
+              <option value="right">Right</option>
+            </select>
+          </div>
+          <div class="setting-row">
+            <label for="set-joy-size">Joystick Size</label>
+            <input id="set-joy-size" type="range" min="80" max="150" step="5" value="110" />
+          </div>
+          <div class="setting-row">
+            <label for="set-btn-size">Action Button Size</label>
+            <input id="set-btn-size" type="range" min="40" max="68" step="2" value="50" />
+          </div>
+          <div class="setting-row">
+            <label for="set-btn-opacity">Mobile Controls Opacity</label>
+            <input id="set-btn-opacity" type="range" min="0.35" max="1" step="0.05" value="0.85" />
+          </div>
+          <div class="setting-row">
+            <label for="set-hud-vis">Show Top HUD</label>
+            <input id="set-hud-vis" type="checkbox" checked />
+          </div>
+          <div class="settings-group-title">Gameplay &amp; Accessibility</div>
+          <div class="setting-row">
+            <label for="set-text-speed">Dialogue Text Speed</label>
+            <select id="set-text-speed">
+              <option value="fast">Fast</option>
+              <option value="normal" selected>Normal</option>
+              <option value="relaxed">Relaxed</option>
+            </select>
+          </div>
+          <div class="setting-row">
+            <label for="set-ui-scale">UI Scale</label>
+            <select id="set-ui-scale">
+              <option value="0.92">Compact (92%)</option>
+              <option value="1" selected>Standard (100%)</option>
+              <option value="1.08">Large (108%)</option>
+            </select>
+          </div>
+          <div class="setting-row">
+            <label for="set-text-size">Text Size</label>
+            <select id="set-text-size">
+              <option value="normal" selected>Standard</option>
+              <option value="large">Large</option>
+            </select>
+          </div>
+          <div class="setting-row">
+            <label for="set-high-contrast">High Contrast</label>
+            <input id="set-high-contrast" type="checkbox" />
+          </div>
+          <div class="setting-row">
+            <label for="set-reduced-motion">Reduced Motion</label>
+            <input id="set-reduced-motion" type="checkbox" />
+          </div>
+          <div class="setting-row">
+            <label for="set-screen-shake">Screen Shake Effects</label>
+            <input id="set-screen-shake" type="checkbox" checked />
+          </div>
+          <div class="setting-row">
+            <label for="set-dev-toggle">Developer Mode</label>
+            <input id="set-dev-toggle" type="checkbox" />
+          </div>
+          <div class="setting-actions">
+            <button id="btn-reset-save" class="pixel-btn danger small" type="button">Reset Save Data</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Developer Panel Modal (v5.0) -->
+    <div id="dev-panel" class="modal-backdrop hidden">
+      <div class="modal-card rpg-panel wide">
+        <div class="modal-header">
+          <h2>🛠 DEVELOPER PANEL (v5.2 Visual QA)</h2>
+          <button id="btn-close-dev" class="pixel-btn small secondary" type="button">✕</button>
+        </div>
+        <div class="dev-grid">
+          <button id="dev-switch-char" class="pixel-btn small" type="button">Switch Active Char</button>
+          <button id="dev-ai-toggle" class="pixel-btn small" type="button">Companion AI: ON</button>
+          <button id="dev-spawn-heart" class="pixel-btn small" type="button">+ Spawn Heart</button>
+          <button id="dev-reset-chars" class="pixel-btn small" type="button">Reset Positions (R)</button>
+          <button id="dev-god-mode" class="pixel-btn small" type="button">God Mode: OFF</button>
+          <button id="dev-show-collision" class="pixel-btn small" type="button">Collisions: OFF</button>
+          <button id="dev-show-hitboxes" class="pixel-btn small" type="button">Hitboxes: OFF</button>
+          <button id="dev-show-fps" class="pixel-btn small" type="button">Dev HUD: ON</button>
+          <button id="dev-unlock-all" class="pixel-btn small accent" type="button">Unlock Stages &amp; Memories</button>
+          <button id="dev-unlock-regions" class="pixel-btn small accent" type="button">Unlock All 5 Regions</button>
+          <button id="dev-complete-stage" class="pixel-btn small accent" type="button">Complete Stage</button>
+          <button id="dev-unlock-cosmetics" class="pixel-btn small accent" type="button">Unlock All Cosmetics</button>
+          <button id="dev-spawn-furniture" class="pixel-btn small accent" type="button">Unlock All Furniture</button>
+          <button id="dev-spawn-ingredients" class="pixel-btn small accent" type="button">+ Spawn Ingredients &amp; Seeds</button>
+          <button id="dev-unlock-achievements" class="pixel-btn small accent" type="button">Unlock All Achievements</button>
+          <button id="dev-tp-home" class="pixel-btn small" type="button">🏡 Teleport to Home</button>
+          <button id="dev-test-photo" class="pixel-btn small" type="button">📷 Test Photo Mode</button>
+          <button id="dev-test-const" class="pixel-btn small" type="button">🌌 Test Constellations</button>
+          <button id="dev-test-pet" class="pixel-btn small" type="button">🐾 Test Pet Happy</button>
+          <button id="dev-complete-side" class="pixel-btn small" type="button">Complete Side Quests</button>
+          <button id="dev-view-save" class="pixel-btn small" type="button">📄 View Save JSON</button>
+          <button id="dev-test-migrate" class="pixel-btn small" type="button">🔄 Test v4 Migration</button>
+          <button id="dev-toggle-ui-ver" class="pixel-btn small primary" type="button">🎨 UI: 5.2 Ref</button>
+          <button id="dev-toggle-mobile-qa" class="pixel-btn small" type="button">📱 Mobile Frame: OFF</button>
+          <button id="dev-toggle-safearea" class="pixel-btn small" type="button">📐 Safe-Area: OFF</button>
+          <button id="dev-audit-assets" class="pixel-btn small accent" type="button">🔍 Run Visual QA Audit</button>
+        </div>
+        <div class="dev-row">
+          <label for="dev-region-select">Teleport Region:</label>
+          <select id="dev-region-select">
+            <option value="sunset_coast">🌅 Sunset Coast</option>
+            <option value="frosted_village">❄️ Frosted Village</option>
+            <option value="crystal_caverns">💎 Crystal Caverns</option>
+            <option value="starfall_highlands">🌌 Starfall Highlands</option>
+            <option value="floating_gardens">🌸 Floating Gardens</option>
+          </select>
+          <button id="dev-region-go" class="pixel-btn small primary" type="button">Go</button>
+        </div>
+        <div class="dev-row">
+          <label for="dev-teleport-select">Jump Ch.1 Stage:</label>
+          <select id="dev-teleport-select">
+            <option value="stage1">Stage 1: The Quiet Meadow</option>
+            <option value="stage2">Stage 2: The Whispering Forest</option>
+            <option value="stage3">Stage 3: The Moonlit Lake</option>
+            <option value="stage4">Stage 4: The Garden of Wishes</option>
+            <option value="stage5">Stage 5: The Heartlight Shrine</option>
+          </select>
+          <button id="dev-teleport-go" class="pixel-btn small primary" type="button">Go</button>
+        </div>
+        <div class="dev-row">
+          <label for="dev-event-select">Festival:</label>
+          <select id="dev-event-select">
+            <option value="flower_festival">🌸 Flower Festival</option>
+            <option value="fireworks_night">🎆 Fireworks Night</option>
+            <option value="snowfall_celebration">❄️ Snowfall Celebration</option>
+            <option value="starlight_night">🌌 Starlight Night</option>
+            <option value="pet_birthday">🎂 Mochi's Birthday</option>
+          </select>
+          <button id="dev-event-go" class="pixel-btn small primary" type="button">Start</button>
+        </div>
+        <div class="dev-row">
+          <label for="dev-time-select">Time:</label>
+          <select id="dev-time-select">
+            <option value="">Auto Cycle</option>
+            <option value="Morning">Morning</option>
+            <option value="Afternoon">Afternoon</option>
+            <option value="Sunset">Sunset</option>
+            <option value="Night">Night</option>
+          </select>
+          <label for="dev-weather-select">Weather:</label>
+          <select id="dev-weather-select">
+            <option value="">Auto</option>
+            <option value="Sunny">Sunny</option>
+            <option value="Cloudy">Cloudy</option>
+            <option value="Rain">Rain</option>
+            <option value="Starlight">Starlight</option>
+          </select>
+        </div>
+        <div class="dev-row">
+          <label for="dev-mg-select">Mini-Game:</label>
+          <select id="dev-mg-select">
+            <option value="fishing">Fishing</option>
+            <option value="flowers">Flower Picking</option>
+            <option value="snowball">Snowball Toss</option>
+            <option value="hideseek">Hide &amp; Seek</option>
+            <option value="memory">Memory Match</option>
+            <option value="butterfly">Butterfly Chase</option>
+          </select>
+          <button id="dev-mg-go" class="pixel-btn small primary" type="button">Launch</button>
+        </div>
+        <div class="dev-row">
+          <label for="dev-speed-slider">Move Speed: <span id="dev-speed-val">1.0x</span></label>
+          <input id="dev-speed-slider" type="range" min="0.5" max="3" step="0.25" value="1" />
+        </div>
+        <div class="dev-footer">
+          <span class="dev-keys">Keys: WASD/Arrows · E/Space Act · F Hug · G Kiss · H Blow · J Dance · Tab Swap · R Reset</span>
+          <button id="dev-reset-all" class="pixel-btn small danger" type="button">Reset All Progress</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Save Data Viewer Modal -->
+    <div id="save-viewer-modal" class="modal-backdrop hidden">
+      <div class="modal-card rpg-panel wide">
+        <div class="modal-header">
+          <h2>SAVE DATA INSPECTOR 📄</h2>
+          <button id="btn-close-save-viewer" class="pixel-btn small secondary" type="button">✕</button>
+        </div>
+        <pre id="save-json-pre" class="save-json-pre"></pre>
+      </div>
+    </div>
+
+    <!-- Credits Modal -->
+    <div id="credits-modal" class="modal-backdrop hidden">
+      <div class="modal-card rpg-panel">
+        <h2>CREDITS ❤️</h2>
+        <p class="credits-copy">
+          <strong>HEART QUEST v5.2 — TOTAL REFERENCE INTEGRATION</strong><br />
+          <em>Cozy RPG × Life Simulator × Romantic Adventure</em><br /><br />
+          Starring <strong>Soufiane</strong> &amp; <strong>Marwa</strong>, with <strong>Mochi</strong>.<br />
+          5 Chapter 1 Stages, 5 Explorable Regions Beyond, Photography Mode, Cooking &amp; Gardening, Festivals, Achievements, and Offline PWA Support.<br /><br />
+          Made with love for cozy adventures together. 🌸
+        </p>
+        <button id="btn-close-credits" class="pixel-btn primary" type="button">Back</button>
+      </div>
+    </div>
+
+    <!-- In-Page Confirm Modal -->
+    <div id="confirm-modal" class="modal-backdrop hidden">
+      <div class="modal-card rpg-panel">
+        <h2 id="confirm-title">Confirm</h2>
+        <p id="confirm-msg"></p>
+        <div class="menu-row">
+          <button id="btn-confirm-yes" class="pixel-btn danger" type="button">Yes</button>
+          <button id="btn-confirm-no" class="pixel-btn secondary" type="button">Cancel</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+
+    <!-- OUR FRIDGE Persistent Inventory Modal -->
+    <div id="modal-fridge" class="modal hidden" role="dialog" aria-label="Our Fridge">
+      <div class="modal-card fridge-card">
+        <div class="modal-header">
+          <h3>🧊 OUR FRIDGE</h3>
+          <button id="btn-close-fridge" class="pixel-btn small" type="button">Close</button>
+        </div>
+        <p class="fridge-sub">Manage cottage ingredients, snacks &amp; drinks — cooking consumes real stock!</p>
+        <div id="fridge-items-grid" class="fridge-grid"></div>
+        <div class="fridge-recipes-wrap">
+          <div class="fridge-recipes-title">🍳 Cook Directly from Fridge</div>
+          <div id="fridge-recipes-list" class="fridge-recipes-list"></div>
+        </div>
+      </div>
+    </div>
+
+
+  <!-- Online Co-op Partner Status Pill -->
+  <div id="mp-partner-pill" class="mp-partner-pill hidden" aria-live="polite"></div>
+
+  <!-- Online Co-op Incoming Invitation Banner -->
+  <div id="mp-invite-banner" class="mp-invite-banner hidden" role="dialog" aria-label="Partner Invitation">
+    <span class="mp-invite-text"></span>
+    <button id="btn-mp-invite-accept" class="pixel-btn primary" type="button">Accept</button>
+    <button id="btn-mp-invite-decline" class="pixel-btn" type="button">Decline</button>
+  </div>
+
+  <!-- Online Co-op Lobby Modal -->
+  <div id="mp-lobby-modal" class="mp-modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="mp-lobby-title">
+    <div class="mp-card">
+      <div class="mp-card-header">
+        <h2 id="mp-lobby-title" class="mp-card-title">💕 PLAY TOGETHER</h2>
+        <button id="btn-mp-close" class="pixel-btn" type="button">Close</button>
+      </div>
+      <p class="mp-subtitle">Share one persistent world in real time. Player 1 plays Soufiane; Player 2 plays Marwa.</p>
+
+      <div class="mp-row" style="display:none;" aria-hidden="true">
+        <input id="mp-server-url" class="mp-input" type="hidden" value="https://heart-quest-server.onrender.com" />
+      </div>
+
+      <div class="mp-row">
+        <button id="btn-mp-create" class="pixel-btn primary" type="button">Create World</button>
+        <button id="btn-mp-reconnect" class="pixel-btn" type="button" disabled>Reconnect</button>
+      </div>
+
+      <div class="mp-row">
+        <input id="mp-join-code" class="mp-input" type="text" maxlength="8" placeholder="Enter invite code (HQ-XXXXX)" />
+        <button id="btn-mp-join" class="pixel-btn" type="button">Join World</button>
+      </div>
+
+      <div class="mp-invite-box">
+        <div style="font-size:0.78rem;color:#7c5236;">YOUR PRIVATE INVITATION CODE</div>
+        <div id="mp-invite-code-display" class="mp-invite-code">—</div>
+        <button id="btn-mp-copy" class="pixel-btn" type="button">Copy Code</button>
+      </div>
+
+      <div class="mp-slots">
+        <div id="mp-slot-soufiane" class="mp-slot">Soufiane · Waiting…</div>
+        <div id="mp-slot-marwa" class="mp-slot">Marwa · Waiting…</div>
+      </div>
+
+      <div class="mp-row" style="justify-content:space-between;margin-top:12px;">
+        <button id="btn-mp-solo" class="pixel-btn" type="button">Return to Single Player</button>
+        <button id="btn-mp-start" class="pixel-btn primary" type="button" disabled>Start Adventure</button>
+      </div>
+
+      <div id="mp-status-text" class="mp-status">Not connected</div>
+    </div>
+  </div>
+
+  </body>
+</html>

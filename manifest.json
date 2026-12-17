@@ -1,0 +1,25 @@
+{
+  "name": "Heart Quest — A Little World for Two",
+  "short_name": "Heart Quest",
+  "description": "A cozy, romantic 2D pixel-art adventure starring Soufiane and Marwa.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#2b213a",
+  "theme_color": "#ff7eb3",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+/* Heart Quest — Online Co-op Lobby & HUD Styling */
+
+.mp-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(24, 15, 18, 0.72);
+  backdrop-filter: blur(4px);
+  padding: 16px;
+}
+.mp-modal-overlay.hidden {
+  display: none !important;
+}
+
+.mp-card {
+  width: min(520px, 95vw);
+  max-height: 92vh;
+  overflow-y: auto;
+  background: linear-gradient(180deg, #fff8eb 0%, #f6e7cb 100%);
+  border: 3px solid #7a4b2a;
+  border-radius: 18px;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.48), inset 0 0 0 2px #d8b57c;
+  padding: 16px 20px;
+  color: #462a19;
+  font-family: Georgia, serif;
+}
+
+.mp-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid #d5b27f;
+  padding-bottom: 10px;
+  margin-bottom: 14px;
+}
+.mp-card-title {
+  margin: 0;
+  font-size: 1.35rem;
+  color: #5b2e1b;
+  letter-spacing: 0.04em;
+}
+.mp-subtitle {
+  margin: 0 0 14px;
+  font-size: 0.9rem;
+  color: #7c5236;
+}
+
+.mp-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+.mp-input {
+  flex: 1 1 160px;
+  padding: 9px 12px;
+  border: 2px solid #b58c59;
+  border-radius: 10px;
+  background: #fffdf7;
+  color: #3d2415;
+  font-size: 0.95rem;
+  font-family: monospace;
+}
+
+.mp-invite-box {
+  background: #fffdf7;
+  border: 2px dashed #b58c59;
+  border-radius: 12px;
+  padding: 12px;
+  text-align: center;
+  margin: 12px 0;
+}
+.mp-invite-code {
+  font-family: monospace;
+  font-size: 1.65rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #7a2f4b;
+  margin: 4px 0;
+}
+
+.mp-slots {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 12px 0;
+}
+.mp-slot {
+  background: #f3e2c4;
+  border: 2px solid #c39a63;
+  border-radius: 10px;
+  padding: 8px 10px;
+  font-size: 0.85rem;
+  text-align: center;
+  font-weight: 600;
+}
+
+.mp-status {
+  font-size: 0.82rem;
+  color: #6b4c33;
+  text-align: center;
+  margin-top: 8px;
+}
+
+.mp-partner-pill {
+  position: fixed;
+  top: 86px;
+  left: 14px;
+  z-index: 42;
+  background: rgba(255, 248, 232, 0.94);
+  border: 2px solid #8c5a32;
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #4b2d1b;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+  pointer-events: none;
+}
+.mp-partner-pill.hidden {
+  display: none !important;
+}
+
+.mp-invite-banner {
+  position: fixed;
+  bottom: 92px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 950;
+  background: linear-gradient(180deg, #fff8eb 0%, #f5e2c0 100%);
+  border: 2px solid #8a5130;
+  border-radius: 14px;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  color: #462a19;
+  font-size: 0.88rem;
+}
+.mp-invite-banner.hidden {
+  display: none !important;
+}

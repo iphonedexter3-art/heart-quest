@@ -1,0 +1,5429 @@
+{
+  "logicalTileSize": 32,
+  "tiles": [
+    {
+      "id": "terrain.grass.light_grass_01",
+      "terrainOrStructureType": "grass",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.grass.light_grass_02",
+      "terrainOrStructureType": "grass",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.grass.dark_grass_01",
+      "terrainOrStructureType": "grass",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.grass.clover_grass_01",
+      "terrainOrStructureType": "grass",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.grass.daisy_grass_01",
+      "terrainOrStructureType": "grass",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.grass.pink_flower_grass_01",
+      "terrainOrStructureType": "grass",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.grass.worn_grass_01",
+      "terrainOrStructureType": "grass",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.grass.tall_grass_01",
+      "terrainOrStructureType": "grass",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.grass.tuft_grass_01",
+      "terrainOrStructureType": "grass",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.path.dirt_path_01",
+      "terrainOrStructureType": "path",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.path.dirt_path_02",
+      "terrainOrStructureType": "path",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.path.dirt_path_03",
+      "terrainOrStructureType": "path",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.path.dirt_path_04",
+      "terrainOrStructureType": "path",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.path.dirt_path_05",
+      "terrainOrStructureType": "path",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.path.dirt_path_06",
+      "terrainOrStructureType": "path",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.path.dirt_path_07",
+      "terrainOrStructureType": "path",
+      "category": "terrain",
+      "dimensions": {
+        "width": 79,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.path.dirt_path_08",
+      "terrainOrStructureType": "path",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.path.dirt_path_09",
+      "terrainOrStructureType": "path",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.transition.grass_dirt_01",
+      "terrainOrStructureType": "transition",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.transition.grass_dirt_02",
+      "terrainOrStructureType": "transition",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.transition.grass_dirt_03",
+      "terrainOrStructureType": "transition",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 79
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.transition.grass_dirt_04",
+      "terrainOrStructureType": "transition",
+      "category": "terrain",
+      "dimensions": {
+        "width": 77,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.transition.grass_dirt_05",
+      "terrainOrStructureType": "transition",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.transition.grass_dirt_06",
+      "terrainOrStructureType": "transition",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.transition.grass_dirt_07",
+      "terrainOrStructureType": "transition",
+      "category": "terrain",
+      "dimensions": {
+        "width": 77,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.transition.grass_dirt_08",
+      "terrainOrStructureType": "transition",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.transition.grass_dirt_09",
+      "terrainOrStructureType": "transition",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.transition.grass_dirt_10",
+      "terrainOrStructureType": "transition",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 79
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.water.water_tile_01",
+      "terrainOrStructureType": "water",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.water.water_tile_02",
+      "terrainOrStructureType": "water",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.water.water_tile_03",
+      "terrainOrStructureType": "water",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.water.water_tile_04",
+      "terrainOrStructureType": "water",
+      "category": "terrain",
+      "dimensions": {
+        "width": 77,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.water.water_tile_05",
+      "terrainOrStructureType": "water",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.water.water_tile_06",
+      "terrainOrStructureType": "water",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.water.water_tile_07",
+      "terrainOrStructureType": "water",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.water.water_tile_08",
+      "terrainOrStructureType": "water",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.water.water_tile_09",
+      "terrainOrStructureType": "water",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.shoreline.shoreline_01",
+      "terrainOrStructureType": "shoreline",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.shoreline.shoreline_02",
+      "terrainOrStructureType": "shoreline",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.shoreline.shoreline_03",
+      "terrainOrStructureType": "shoreline",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.shoreline.shoreline_04",
+      "terrainOrStructureType": "shoreline",
+      "category": "terrain",
+      "dimensions": {
+        "width": 79,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.shoreline.shoreline_05",
+      "terrainOrStructureType": "shoreline",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.shoreline.shoreline_06",
+      "terrainOrStructureType": "shoreline",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.shoreline.shoreline_07",
+      "terrainOrStructureType": "shoreline",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.shoreline.shoreline_08",
+      "terrainOrStructureType": "shoreline",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.shoreline.shoreline_09",
+      "terrainOrStructureType": "shoreline",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "terrain.shoreline.shoreline_10",
+      "terrainOrStructureType": "shoreline",
+      "category": "terrain",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "architecture.roof_pink.module_01",
+      "terrainOrStructureType": "roof_pink",
+      "category": "architecture",
+      "dimensions": {
+        "width": 78,
+        "height": 69
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.roof_pink.module_02",
+      "terrainOrStructureType": "roof_pink",
+      "category": "architecture",
+      "dimensions": {
+        "width": 79,
+        "height": 71
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.roof_pink.module_03",
+      "terrainOrStructureType": "roof_pink",
+      "category": "architecture",
+      "dimensions": {
+        "width": 78,
+        "height": 80
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.roof_pink.module_04",
+      "terrainOrStructureType": "roof_pink",
+      "category": "architecture",
+      "dimensions": {
+        "width": 79,
+        "height": 70
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.roof_pink.module_05",
+      "terrainOrStructureType": "roof_pink",
+      "category": "architecture",
+      "dimensions": {
+        "width": 82,
+        "height": 72
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.roof_pink.module_06",
+      "terrainOrStructureType": "roof_pink",
+      "category": "architecture",
+      "dimensions": {
+        "width": 79,
+        "height": 76
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.roof_pink.module_07",
+      "terrainOrStructureType": "roof_pink",
+      "category": "architecture",
+      "dimensions": {
+        "width": 78,
+        "height": 81
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.roof_pink.module_08",
+      "terrainOrStructureType": "roof_pink",
+      "category": "architecture",
+      "dimensions": {
+        "width": 49,
+        "height": 59
+      },
+      "tileFootprint": {
+        "width": 2,
+        "height": 2
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.roof_pink.module_09",
+      "terrainOrStructureType": "roof_pink",
+      "category": "architecture",
+      "dimensions": {
+        "width": 78,
+        "height": 79
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.roof_pink.module_10",
+      "terrainOrStructureType": "roof_pink",
+      "category": "architecture",
+      "dimensions": {
+        "width": 78,
+        "height": 79
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.roof_brown.module_01",
+      "terrainOrStructureType": "roof_brown",
+      "category": "architecture",
+      "dimensions": {
+        "width": 78,
+        "height": 69
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.roof_brown.module_02",
+      "terrainOrStructureType": "roof_brown",
+      "category": "architecture",
+      "dimensions": {
+        "width": 79,
+        "height": 69
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.roof_brown.module_03",
+      "terrainOrStructureType": "roof_brown",
+      "category": "architecture",
+      "dimensions": {
+        "width": 79,
+        "height": 80
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.roof_brown.module_04",
+      "terrainOrStructureType": "roof_brown",
+      "category": "architecture",
+      "dimensions": {
+        "width": 79,
+        "height": 70
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.roof_brown.module_05",
+      "terrainOrStructureType": "roof_brown",
+      "category": "architecture",
+      "dimensions": {
+        "width": 82,
+        "height": 73
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.roof_brown.module_06",
+      "terrainOrStructureType": "roof_brown",
+      "category": "architecture",
+      "dimensions": {
+        "width": 79,
+        "height": 76
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.roof_brown.module_07",
+      "terrainOrStructureType": "roof_brown",
+      "category": "architecture",
+      "dimensions": {
+        "width": 79,
+        "height": 82
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.roof_brown.module_08",
+      "terrainOrStructureType": "roof_brown",
+      "category": "architecture",
+      "dimensions": {
+        "width": 50,
+        "height": 59
+      },
+      "tileFootprint": {
+        "width": 2,
+        "height": 2
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.roof_brown.module_09",
+      "terrainOrStructureType": "roof_brown",
+      "category": "architecture",
+      "dimensions": {
+        "width": 78,
+        "height": 80
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.roof_brown.module_10",
+      "terrainOrStructureType": "roof_brown",
+      "category": "architecture",
+      "dimensions": {
+        "width": 78,
+        "height": 80
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.wall.wall_detail_r2_01",
+      "terrainOrStructureType": "wall",
+      "category": "architecture",
+      "dimensions": {
+        "width": 78,
+        "height": 79
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.wall.wall_detail_r2_02",
+      "terrainOrStructureType": "wall",
+      "category": "architecture",
+      "dimensions": {
+        "width": 78,
+        "height": 96
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.wall.wall_detail_r2_03",
+      "terrainOrStructureType": "wall",
+      "category": "architecture",
+      "dimensions": {
+        "width": 79,
+        "height": 95
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.wall.wall_detail_r2_04",
+      "terrainOrStructureType": "wall",
+      "category": "architecture",
+      "dimensions": {
+        "width": 79,
+        "height": 79
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.wall.wall_detail_r2_05",
+      "terrainOrStructureType": "wall",
+      "category": "architecture",
+      "dimensions": {
+        "width": 78,
+        "height": 79
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.wall.wall_detail_r2_06",
+      "terrainOrStructureType": "wall",
+      "category": "architecture",
+      "dimensions": {
+        "width": 52,
+        "height": 71
+      },
+      "tileFootprint": {
+        "width": 2,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.wall.wall_detail_r2_07",
+      "terrainOrStructureType": "wall",
+      "category": "architecture",
+      "dimensions": {
+        "width": 56,
+        "height": 70
+      },
+      "tileFootprint": {
+        "width": 2,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.wall.wall_detail_r2_08",
+      "terrainOrStructureType": "wall",
+      "category": "architecture",
+      "dimensions": {
+        "width": 79,
+        "height": 79
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.wall.wall_detail_r2_09",
+      "terrainOrStructureType": "wall",
+      "category": "architecture",
+      "dimensions": {
+        "width": 78,
+        "height": 79
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.wall.wall_detail_r2_10",
+      "terrainOrStructureType": "wall",
+      "category": "architecture",
+      "dimensions": {
+        "width": 78,
+        "height": 79
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.wall.wall_detail_r3_01",
+      "terrainOrStructureType": "wall",
+      "category": "architecture",
+      "dimensions": {
+        "width": 78,
+        "height": 79
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.wall.wall_detail_r3_02",
+      "terrainOrStructureType": "wall",
+      "category": "architecture",
+      "dimensions": {
+        "width": 79,
+        "height": 96
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.wall.wall_detail_r3_03",
+      "terrainOrStructureType": "wall",
+      "category": "architecture",
+      "dimensions": {
+        "width": 79,
+        "height": 97
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 4
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.wall.wall_detail_r3_04",
+      "terrainOrStructureType": "wall",
+      "category": "architecture",
+      "dimensions": {
+        "width": 79,
+        "height": 96
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.wall.wall_detail_r3_05",
+      "terrainOrStructureType": "wall",
+      "category": "architecture",
+      "dimensions": {
+        "width": 51,
+        "height": 79
+      },
+      "tileFootprint": {
+        "width": 2,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.wall.wall_detail_r3_06",
+      "terrainOrStructureType": "wall",
+      "category": "architecture",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.wall.wall_detail_r3_07",
+      "terrainOrStructureType": "wall",
+      "category": "architecture",
+      "dimensions": {
+        "width": 69,
+        "height": 95
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.wall.wall_detail_r3_08",
+      "terrainOrStructureType": "wall",
+      "category": "architecture",
+      "dimensions": {
+        "width": 39,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 2,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.wall.wall_detail_r3_09",
+      "terrainOrStructureType": "wall",
+      "category": "architecture",
+      "dimensions": {
+        "width": 19,
+        "height": 34
+      },
+      "tileFootprint": {
+        "width": 1,
+        "height": 2
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.wall.wall_detail_r3_10",
+      "terrainOrStructureType": "wall",
+      "category": "architecture",
+      "dimensions": {
+        "width": 65,
+        "height": 70
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.cottage.cottage_pink_01",
+      "terrainOrStructureType": "cottage",
+      "category": "architecture",
+      "dimensions": {
+        "width": 78,
+        "height": 31
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 1
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.exterior.prop_01",
+      "terrainOrStructureType": "exterior",
+      "category": "architecture",
+      "dimensions": {
+        "width": 220,
+        "height": 274
+      },
+      "tileFootprint": {
+        "width": 7,
+        "height": 9
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.exterior.prop_02",
+      "terrainOrStructureType": "exterior",
+      "category": "architecture",
+      "dimensions": {
+        "width": 248,
+        "height": 258
+      },
+      "tileFootprint": {
+        "width": 8,
+        "height": 9
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.exterior.prop_03",
+      "terrainOrStructureType": "exterior",
+      "category": "architecture",
+      "dimensions": {
+        "width": 234,
+        "height": 241
+      },
+      "tileFootprint": {
+        "width": 8,
+        "height": 8
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.exterior.prop_04",
+      "terrainOrStructureType": "exterior",
+      "category": "architecture",
+      "dimensions": {
+        "width": 199,
+        "height": 197
+      },
+      "tileFootprint": {
+        "width": 7,
+        "height": 7
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.exterior.prop_01_02",
+      "terrainOrStructureType": "exterior",
+      "category": "architecture",
+      "dimensions": {
+        "width": 160,
+        "height": 45
+      },
+      "tileFootprint": {
+        "width": 5,
+        "height": 2
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.exterior.prop_02_02",
+      "terrainOrStructureType": "exterior",
+      "category": "architecture",
+      "dimensions": {
+        "width": 20,
+        "height": 87
+      },
+      "tileFootprint": {
+        "width": 1,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.exterior.prop_03_02",
+      "terrainOrStructureType": "exterior",
+      "category": "architecture",
+      "dimensions": {
+        "width": 151,
+        "height": 47
+      },
+      "tileFootprint": {
+        "width": 5,
+        "height": 2
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.exterior.prop_04_02",
+      "terrainOrStructureType": "exterior",
+      "category": "architecture",
+      "dimensions": {
+        "width": 38,
+        "height": 61
+      },
+      "tileFootprint": {
+        "width": 2,
+        "height": 2
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.exterior.prop_05",
+      "terrainOrStructureType": "exterior",
+      "category": "architecture",
+      "dimensions": {
+        "width": 40,
+        "height": 74
+      },
+      "tileFootprint": {
+        "width": 2,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.exterior.prop_06",
+      "terrainOrStructureType": "exterior",
+      "category": "architecture",
+      "dimensions": {
+        "width": 46,
+        "height": 68
+      },
+      "tileFootprint": {
+        "width": 2,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.exterior.prop_01_03",
+      "terrainOrStructureType": "exterior",
+      "category": "architecture",
+      "dimensions": {
+        "width": 164,
+        "height": 51
+      },
+      "tileFootprint": {
+        "width": 6,
+        "height": 2
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.exterior.prop_02_03",
+      "terrainOrStructureType": "exterior",
+      "category": "architecture",
+      "dimensions": {
+        "width": 139,
+        "height": 59
+      },
+      "tileFootprint": {
+        "width": 5,
+        "height": 2
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.exterior.prop_03_03",
+      "terrainOrStructureType": "exterior",
+      "category": "architecture",
+      "dimensions": {
+        "width": 87,
+        "height": 74
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.exterior.prop_04_03",
+      "terrainOrStructureType": "exterior",
+      "category": "architecture",
+      "dimensions": {
+        "width": 108,
+        "height": 149
+      },
+      "tileFootprint": {
+        "width": 4,
+        "height": 5
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.exterior.prop_05_02",
+      "terrainOrStructureType": "exterior",
+      "category": "architecture",
+      "dimensions": {
+        "width": 129,
+        "height": 104
+      },
+      "tileFootprint": {
+        "width": 5,
+        "height": 4
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.exterior.prop_06_02",
+      "terrainOrStructureType": "exterior",
+      "category": "architecture",
+      "dimensions": {
+        "width": 36,
+        "height": 64
+      },
+      "tileFootprint": {
+        "width": 2,
+        "height": 2
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.exterior.prop_07",
+      "terrainOrStructureType": "exterior",
+      "category": "architecture",
+      "dimensions": {
+        "width": 46,
+        "height": 80
+      },
+      "tileFootprint": {
+        "width": 2,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "architecture.exterior.prop_08",
+      "terrainOrStructureType": "exterior",
+      "category": "architecture",
+      "dimensions": {
+        "width": 55,
+        "height": 76
+      },
+      "tileFootprint": {
+        "width": 2,
+        "height": 3
+      },
+      "seamless": false,
+      "animated": false,
+      "transitionCompatible": false
+    },
+    {
+      "id": "coast.terrain.r1_01",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r1_02",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r1_03",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 77,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r1_04",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 79,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r1_05",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r1_06",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r1_07",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r1_08",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r1_09",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 79,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r1_10",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r2_01",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r2_02",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r2_03",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 77,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r2_04",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 79,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r2_05",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r2_06",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r2_07",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 79
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r2_08",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r2_09",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 79
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r2_10",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r3_01",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r3_02",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r3_03",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r3_04",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 79,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r3_05",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r3_06",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r3_07",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r3_08",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r3_09",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 79,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r3_10",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r4_01",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r4_02",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r4_03",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r4_04",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 79,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r4_05",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r4_06",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r4_07",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r4_08",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r4_09",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "coast.terrain.r4_10",
+      "terrainOrStructureType": "terrain",
+      "category": "coast",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r1_01",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r1_02",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r1_03",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r1_04",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r1_05",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r1_06",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r1_07",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r1_08",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r1_09",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r2_01",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r2_02",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r2_03",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r2_04",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r2_05",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r2_06",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r2_07",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r2_08",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r2_09",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r2_10",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r3_01",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 77
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r3_02",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 77
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r3_03",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 77,
+        "height": 77
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r3_04",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 77
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r3_05",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 77
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r3_06",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 77
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r3_07",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 77
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r3_08",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 77
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r3_09",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 77,
+        "height": 77
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r3_10",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 77
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r4_01",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r4_02",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r4_03",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r4_04",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 79,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r4_05",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r4_06",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r4_07",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r4_08",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 71
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r4_09",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 78,
+        "height": 72
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "forest.terrain.r4_10",
+      "terrainOrStructureType": "terrain",
+      "category": "forest",
+      "dimensions": {
+        "width": 58,
+        "height": 69
+      },
+      "tileFootprint": {
+        "width": 2,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r1_01",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r1_02",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r1_03",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r1_04",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r1_05",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r1_06",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r1_07",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r1_08",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r1_09",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r1_10",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r2_01",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r2_02",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r2_03",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r2_04",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r2_05",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 79,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r2_06",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r2_07",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 79
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r2_08",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r2_09",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r2_10",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 79
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r3_01",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r3_02",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r3_03",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r3_04",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r3_05",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r3_06",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r3_07",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r3_08",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r3_09",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r3_10",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r4_01",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r4_02",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r4_03",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r4_04",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r4_05",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r4_06",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r4_07",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r4_08",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "winter.terrain.r4_09",
+      "terrainOrStructureType": "terrain",
+      "category": "winter",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r1_01",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r1_02",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r1_03",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r1_04",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r1_05",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r1_06",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r1_07",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 79,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r1_08",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r1_09",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r2_01",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r2_02",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 78,
+        "height": 79
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r2_03",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r2_04",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r2_05",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r2_06",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r2_07",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 79,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r2_08",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r2_09",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r3_01",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 78,
+        "height": 71
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r3_02",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 78,
+        "height": 71
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r3_03",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 53,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 2,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r3_04",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 54,
+        "height": 79
+      },
+      "tileFootprint": {
+        "width": 2,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r3_05",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r3_06",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r3_07",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r3_08",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 71,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r3_09",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 66,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r3_10",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 64,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 2,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r4_01",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 78,
+        "height": 59
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 2
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r4_02",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 78,
+        "height": 59
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 2
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r4_03",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 53,
+        "height": 59
+      },
+      "tileFootprint": {
+        "width": 2,
+        "height": 2
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r4_04",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 54,
+        "height": 59
+      },
+      "tileFootprint": {
+        "width": 2,
+        "height": 2
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r4_05",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r4_06",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 57,
+        "height": 71
+      },
+      "tileFootprint": {
+        "width": 2,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r4_07",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 79,
+        "height": 73
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r4_08",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 65,
+        "height": 71
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "cavern.terrain.r4_09",
+      "terrainOrStructureType": "terrain",
+      "category": "cavern",
+      "dimensions": {
+        "width": 66,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r1_01",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r1_02",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r1_03",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r1_04",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 79,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r1_05",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r1_06",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r1_07",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r1_08",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r1_09",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 79,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r2_01",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r2_02",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r2_03",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 79,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r2_04",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 79,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r2_05",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r2_06",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r2_07",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 79,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r2_08",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r2_09",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r3_01",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r3_02",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 78,
+        "height": 79
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r3_03",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r3_04",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 79,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r3_05",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r3_06",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r3_07",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 79,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r3_08",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r3_09",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r3_10",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r4_01",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r4_02",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 78,
+        "height": 76
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r4_03",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 64,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 2,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r4_04",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 64,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 2,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r4_05",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 64,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 2,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r4_06",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 64,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 2,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r4_07",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 79,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r4_08",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r4_09",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 79,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "highlands.terrain.r4_10",
+      "terrainOrStructureType": "terrain",
+      "category": "highlands",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r1_01",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r1_02",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r1_03",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r1_04",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 67,
+        "height": 69
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r1_05",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 67,
+        "height": 70
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r1_06",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 66,
+        "height": 65
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r1_07",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 79,
+        "height": 65
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r1_08",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 78,
+        "height": 65
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r1_09",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 69,
+        "height": 68
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r1_10",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 47,
+        "height": 54
+      },
+      "tileFootprint": {
+        "width": 2,
+        "height": 2
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r2_01",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 78,
+        "height": 75
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r2_02",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r2_03",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 78,
+        "height": 77
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r2_04",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 67,
+        "height": 79
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r2_05",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 66,
+        "height": 79
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r2_06",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 67,
+        "height": 80
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r2_07",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 78,
+        "height": 80
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r2_08",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 78,
+        "height": 80
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r2_09",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 69,
+        "height": 80
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r2_10",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 65,
+        "height": 63
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 2
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r3_01",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 78,
+        "height": 50
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 2
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r3_02",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 50,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 2,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r3_03",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 63,
+        "height": 64
+      },
+      "tileFootprint": {
+        "width": 2,
+        "height": 2
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r3_04",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 79,
+        "height": 64
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 2
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r3_05",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 79,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r3_06",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r3_07",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 77,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r3_08",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 71,
+        "height": 70
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r3_09",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 79,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r3_10",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r4_01",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r4_02",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r4_03",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 79,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r4_04",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 79,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r4_05",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r4_06",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r4_07",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 72,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r4_08",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r4_09",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 79,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    },
+    {
+      "id": "floating.terrain.r4_10",
+      "terrainOrStructureType": "terrain",
+      "category": "floating",
+      "dimensions": {
+        "width": 78,
+        "height": 78
+      },
+      "tileFootprint": {
+        "width": 3,
+        "height": 3
+      },
+      "seamless": true,
+      "animated": false,
+      "transitionCompatible": true
+    }
+  ]
+}

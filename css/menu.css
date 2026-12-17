@@ -1,0 +1,403 @@
+/* Heart Quest — Main Menu Master Recreation (1536x864 Reference Match) */
+
+#main-menu {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  overflow: hidden;
+  background: #6c4d5b;
+  border: none;
+  box-shadow: none;
+}
+
+.menu-art-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  z-index: 0;
+}
+
+#menu-bg-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.72;
+}
+
+/* Keep the sunset luminous and faithful to the reference — no heavy dark scrim */
+.menu-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: radial-gradient(circle at 50% 44%, rgba(255, 240, 210, 0.03) 0%, rgba(72, 34, 24, 0.08) 100%);
+}
+
+/* Thin ornamental golden-brown frame around the entire screen */
+.menu-frame {
+  position: absolute;
+  inset: clamp(6px, 0.8vw, 12px);
+  z-index: 4;
+  pointer-events: none;
+  border: 2px solid #8a5634;
+  box-shadow:
+    inset 0 0 0 1px #e7c079,
+    0 0 0 1px #5c341f;
+}
+
+.mf-corner {
+  position: absolute;
+  width: clamp(22px, 2.4vw, 38px);
+  height: clamp(22px, 2.4vw, 38px);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' shape-rendering='crispEdges'%3E%3Cpath d='M0 0h16v4H4v12H0z' fill='%23784628'/%3E%3Cpath d='M2 2h12v2H4v10H2z' fill='%23f2cc7c'/%3E%3Crect x='6' y='6' width='6' height='6' fill='%23784628'/%3E%3Crect x='7' y='7' width='4' height='4' fill='%23f2cc7c'/%3E%3Crect x='14' y='4' width='4' height='4' fill='%23784628'/%3E%3Crect x='4' y='14' width='4' height='4' fill='%23784628'/%3E%3C/svg%3E");
+}
+.mf-tl { top: -3px; left: -3px; }
+.mf-tr { top: -3px; right: -3px; transform: scaleX(-1); }
+.mf-bl { bottom: -3px; left: -3px; transform: scaleY(-1); }
+.mf-br { bottom: -3px; right: -3px; transform: scale(-1, -1); }
+
+/* Main vertical stack positioned exactly like the 1536x864 reference */
+.menu-content {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  height: 100%;
+  padding: clamp(20px, 5.2vh, 52px) 16px clamp(26px, 5vh, 48px);
+  box-sizing: border-box;
+}
+
+/* Title Crest: Floating golden heart + HEART QUEST fantasy serif logo + subtitle */
+.title-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: clamp(10px, 2.2vh, 24px);
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+  width: min(92vw, 760px);
+}
+
+.title-hearts {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: clamp(-8px, -1vh, -4px);
+  filter: drop-shadow(0 0 10px rgba(255, 224, 130, 0.72));
+}
+
+.hq-heart-svg {
+  width: clamp(28px, 3.2vw, 48px);
+  height: auto;
+  display: block;
+}
+
+.game-title {
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+  width: clamp(280px, 50vw, 760px);
+  background: none;
+  -webkit-text-fill-color: unset;
+}
+
+.hq-logo-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow: visible;
+}
+
+.game-subtitle {
+  margin: clamp(0px, 0.4vh, 6px) 0 0;
+  font-family: 'Trebuchet MS', 'Segoe UI', system-ui, sans-serif;
+  font-size: clamp(10px, 1.35vw, 20px);
+  font-weight: 800;
+  letter-spacing: clamp(0.08em, 0.14vw, 0.14em);
+  text-transform: uppercase;
+  color: #5b2c1d;
+  text-shadow: 0 1px 0 rgba(255, 242, 210, 0.65);
+  white-space: nowrap;
+}
+
+/* Central Wooden Parchment Menu Panel */
+.menu-scroll-card {
+  position: relative;
+  width: clamp(268px, 24.5vw, 384px);
+  margin-top: clamp(2px, 1.8vh, 22px);
+  background: linear-gradient(180deg, #f8e9c9 0%, #f1dbb1 55%, #ead09f 100%);
+  border: 3px solid #6b3f24;
+  border-radius: 3px;
+  box-shadow:
+    inset 0 0 0 2px #b67e46,
+    inset 0 0 0 4px #e5be78,
+    inset 0 0 0 6px #8f5c35,
+    0 8px 20px rgba(48, 22, 12, 0.32);
+  padding: clamp(24px, 3.2vh, 32px) clamp(14px, 1.6vw, 22px) clamp(12px, 1.8vh, 18px);
+  box-sizing: border-box;
+}
+
+/* Wooden Top Pediment with centered heart & leaf sprigs */
+.menu-scroll-header {
+  position: absolute;
+  top: -14px;
+  left: -3px;
+  right: -3px;
+  height: 28px;
+  background: linear-gradient(180deg, #b87e45 0%, #9b6434 58%, #7b4a26 100%);
+  border: 3px solid #5e341c;
+  border-radius: 6px 6px 2px 2px;
+  box-shadow: inset 0 2px 0 rgba(255, 225, 160, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.ms-heart {
+  color: #f9d182;
+  font-size: 16px;
+  line-height: 1;
+  text-shadow: 0 1px 0 #4d1e17, 0 0 6px rgba(255, 224, 130, 0.6);
+}
+
+.ms-vine {
+  display: inline-block;
+  width: 56px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #4d2914 35%, #4d2914);
+  position: relative;
+}
+.ms-vine-r {
+  background: linear-gradient(90deg, #4d2914, #4d2914 65%, transparent);
+}
+.ms-vine::after {
+  content: '❧';
+  position: absolute;
+  top: -8px;
+  font-size: 12px;
+  color: #4d2914;
+}
+.ms-vine-l::after { right: 8px; }
+.ms-vine-r::after { left: 8px; transform: scaleX(-1); }
+
+/* 4 ornamental brass corner rivets on the parchment panel */
+.ms-corner {
+  position: absolute;
+  width: 11px;
+  height: 11px;
+  background: radial-gradient(circle at 35% 35%, #ffe9a8, #c98c3a 70%, #6b3d1e);
+  border: 1px solid #542d17;
+  border-radius: 1px;
+  z-index: 2;
+}
+.ms-tl { top: -2px; left: -2px; }
+.ms-tr { top: -2px; right: -2px; }
+.ms-bl { bottom: -2px; left: -2px; }
+.ms-br { bottom: -2px; right: -2px; }
+
+/* Exact 7 vertical parchment buttons */
+.menu-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(6px, 1.15vh, 11px);
+  width: 100%;
+}
+
+.menu-buttons .pixel-btn {
+  position: relative;
+  width: 100%;
+  min-height: clamp(32px, 5.1vh, 46px);
+  padding: 6px 14px;
+  margin: 0;
+  border-radius: 4px;
+  border: 2px solid #8a5632;
+  background: linear-gradient(180deg, #f9ebd0 0%, #f0dbb3 62%, #e4c694 100%);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 250, 234, 0.85),
+    inset 0 -2px 0 rgba(140, 92, 48, 0.35),
+    0 2px 0 rgba(92, 50, 26, 0.42);
+  color: #4b2316;
+  font-family: 'Trebuchet MS', 'Segoe UI', system-ui, sans-serif;
+  font-size: clamp(12px, 1.3vw, 19px);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-shadow: 0 1px 0 rgba(255, 248, 224, 0.7);
+  cursor: pointer;
+  transition: transform 0.08s ease, filter 0.12s ease, background 0.12s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-buttons .pixel-btn:hover:not(:disabled),
+.menu-buttons .pixel-btn:focus-visible {
+  background: linear-gradient(180deg, #fbe4a7 0%, #efc576 62%, #e1aa54 100%);
+  border-color: #6f3c1e;
+  color: #3d190e;
+  transform: translateY(-1px);
+  outline: none;
+}
+
+.menu-buttons .pixel-btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+/* First / selected button: warm golden highlight + circular glowing indicator arrow at left */
+.menu-buttons .pixel-btn.primary,
+.menu-buttons .pixel-btn.active-item {
+  background: linear-gradient(180deg, #fde39d 0%, #f0c26b 65%, #e2a74d 100%);
+  border-color: #6d3c1e;
+  color: #3c180e;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 250, 215, 0.9),
+    inset 0 -2px 0 rgba(132, 78, 30, 0.45),
+    0 2px 0 rgba(86, 44, 22, 0.55);
+}
+
+.menu-buttons .pixel-btn.primary::before,
+.menu-buttons .pixel-btn.active-item::before {
+  content: '';
+  position: absolute;
+  left: -8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 38% 38%, #fff9d6, #f5b94c 72%, #8c4d1e);
+  border: 2px solid #5c2d17;
+  box-shadow: 0 0 8px rgba(255, 224, 128, 0.8);
+}
+
+.menu-buttons .pixel-btn:disabled {
+  opacity: 0.72;
+  cursor: not-allowed;
+  filter: saturate(0.75);
+}
+
+/* Bottom Footer Corner Text */
+.menu-footer-bar {
+  position: absolute;
+  left: clamp(20px, 3vw, 44px);
+  right: clamp(20px, 3vw, 44px);
+  bottom: clamp(14px, 2.2vh, 26px);
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
+  font-family: 'Trebuchet MS', 'Segoe UI', system-ui, sans-serif;
+  font-size: clamp(10px, 1.05vw, 16px);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #f6e7c8;
+  text-shadow: 0 2px 3px rgba(30, 14, 8, 0.9), 0 0 2px rgba(30, 14, 8, 0.9);
+}
+
+/* === MOBILE LANDSCAPE (844x390) === */
+@media (max-height: 460px) and (orientation: landscape) {
+  .menu-content {
+    padding: 10px 16px 18px;
+  }
+  .title-badge {
+    margin-bottom: 6px;
+  }
+  .hq-heart-svg {
+    width: 24px;
+  }
+  .game-title {
+    width: min(52vw, 310px);
+  }
+  .game-subtitle {
+    font-size: 9px;
+    margin-top: 1px;
+  }
+  .menu-scroll-card {
+    width: min(260px, 36vw);
+    margin-top: 6px;
+    padding: 16px 12px 10px;
+  }
+  .menu-scroll-header {
+    top: -11px;
+    height: 20px;
+  }
+  .ms-heart { font-size: 12px; }
+  .ms-vine { width: 32px; }
+  .menu-buttons {
+    gap: 4px;
+  }
+  .menu-buttons .pixel-btn {
+    min-height: 26px;
+    padding: 3px 10px;
+    font-size: 10px;
+  }
+  .menu-footer-bar {
+    bottom: 10px;
+    font-size: 9px;
+  }
+}
+
+/* === MOBILE PORTRAIT (390x844) === */
+@media (max-width: 600px) and (orientation: portrait) {
+  .menu-art-bg {
+    object-position: 78% center;
+  }
+  .menu-content {
+    justify-content: flex-start;
+    padding: max(48px, 8vh) 16px max(48px, 7vh);
+  }
+  .title-badge {
+    margin-bottom: 24px;
+    width: 96vw;
+  }
+  .hq-heart-svg {
+    width: 34px;
+  }
+  .game-title {
+    width: 92vw;
+  }
+  .game-subtitle {
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    white-space: normal;
+  }
+  .menu-scroll-card {
+    width: min(320px, 88vw);
+    margin-top: 8px;
+    padding: 26px 16px 14px;
+  }
+  .menu-buttons {
+    gap: 8px;
+  }
+  .menu-buttons .pixel-btn {
+    min-height: 40px;
+    font-size: 13px;
+  }
+  .menu-footer-bar {
+    font-size: 10px;
+    bottom: 16px;
+    left: 16px;
+    right: 16px;
+  }
+}
